@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{a as e}from"#entry";function t(){let t=e(`kl-toasts`,()=>[]);function n(e,n=`success`){let r=Date.now()+Math.random();t.value.push({id:r,text:e,tone:n}),setTimeout(()=>{t.value=t.value.filter(e=>e.id!==r)},3600)}function r(e){t.value=t.value.filter(t=>t.id!==e)}return{toasts:t,show:n,dismiss:r}}export{t};

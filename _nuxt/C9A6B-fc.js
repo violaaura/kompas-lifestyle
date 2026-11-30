@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{I as e,Q as t,t as n,tt as r}from"#entry";var i={},a={class:`min-h-screen`};function o(n,i){return t(),e(`div`,a,[r(n.$slots,`default`)])}var s=n(i,[[`render`,o]]);export{s as default};

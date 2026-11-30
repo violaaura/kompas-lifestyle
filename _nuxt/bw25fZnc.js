@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{X as e,ct as t,h as n}from"#entry";function r(){let r=n();function i(e){e&&setTimeout(()=>document.getElementById(e.slice(1))?.scrollIntoView({behavior:`smooth`,block:`start`}),250)}e(()=>i(r.hash)),t(()=>r.hash,i)}export{r as t};
