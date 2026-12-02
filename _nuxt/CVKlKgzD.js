@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./CzZyJlW4.js";import{H as t,P as n,Q as r,h as i,lt as a,m as o,n as s}from"#entry";var c=t({__name:`mvp`,async setup(t){let c,l,{concept:u}=e(),d=i();return u.value===`concept-a`&&([c,l]=a(()=>o(d.fullPath.replace(/^\/concept-a/,`/concept-b`),{replace:!0})),await c,l()),(e,t)=>(r(),n(s))}});export{c as default};
