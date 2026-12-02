@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e={open:`Registrasi dibuka`,soon:`Segera dibuka`,scheduled:`Terjadwal`,waitlist:`Waitlist`,closed:`Ditutup`,past:`Sudah lewat`},t={open:`success`,soon:`brand`,scheduled:`brand`,waitlist:`warning`,closed:`muted`,past:`muted`},n={free:`Gratis`,paid:`Berbayar · info menyusul`,"members-only":`Khusus member`,"member-quota":`Kuota member`,open:`Terbuka umum`};function r(t){return t.status===`past`?t.gallery?.length?`Selesai · ada galeri`:`Selesai`:e[t.status]}export{t as i,r as n,e as r,n as t};
