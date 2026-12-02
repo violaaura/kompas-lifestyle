@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(e,t=!1){return[`relative inline-flex shrink-0 items-center whitespace-nowrap px-3 font-grotesk font-semibold outline-none transition-colors`,`after:absolute after:inset-x-3 after:bottom-0 after:h-[2px] after:origin-left after:bg-kl-cobalt after:transition-transform after:duration-300`,e?`${t?`text-white`:`text-kl-ink`} after:scale-x-100`:`${t?`text-white/75 hover:text-white`:`text-kl-ink/60 hover:text-kl-ink`} after:scale-x-0 hover:after:scale-x-100 focus-visible:after:scale-x-100`].join(` `)}export{e as t};
