@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e={open:`Registrasi dibuka`,soon:`Segera dibuka`,waitlist:`Waitlist`,closed:`Ditutup`,past:`Sudah lewat`},t={open:`success`,soon:`brand`,waitlist:`warning`,closed:`muted`,past:`muted`},n={free:`Gratis`,paid:`Berbayar · info menyusul`,"members-only":`Khusus member`,"subscribers-only":`Khusus subscriber (simulasi)`,"member-quota":`Kuota member`,open:`Terbuka umum`};export{e as n,t as r,n as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./CcMTcfFf.js";import{H as t,P as n,Q as r,h as i,m as a,n as o,ut as s}from"#entry";var c=t({__name:`mvp`,async setup(t){let c,l,{concept:u}=e(),d=i();return u.value===`concept-a`&&([c,l]=s(()=>a(d.fullPath.replace(/^\/concept-a/,`/concept-b`),{replace:!0})),await c,l()),(e,t)=>(r(),n(o))}});export{c as default};
