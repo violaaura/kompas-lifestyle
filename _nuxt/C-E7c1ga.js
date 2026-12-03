@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,H as t,P as n,dt as r,h as i,m as a,n as o}from"#entry";var s=t({__name:`iterasi-1`,async setup(t){let s,c,l=i();return l.params.concept===`concept-a`&&([s,c]=r(()=>a(l.fullPath.replace(/^\/concept-a/,`/concept-b`),{replace:!0})),await s,c()),(t,r)=>(e(),n(o))}});export{s as default};
