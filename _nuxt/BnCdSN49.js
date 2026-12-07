@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./fNoKJgdP.js";import{$ as t,H as n,I as r,Z as i,h as a,m as o}from"#entry";var s={class:`min-h-[60vh]`},c=n({__name:`next`,setup(n){let{setScenario:c}=e(),l=a();return i(()=>{c(`next`),o({path:`/lifestyle`,hash:l.hash},{replace:!0})}),(e,n)=>(t(),r(`div`,s))}});export{c as default};

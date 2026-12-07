@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{M as e,a as t}from"#entry";var n=`ls-scenario`;function r(){let r=t(`ls-scenario`,()=>`mvp`),i=e(()=>r.value===`next`);function a(e){r.value=e,localStorage.setItem(n,e)}function o(){let e=new URLSearchParams(window.location.search).get(`skenario`),t=localStorage.getItem(n),r=e===`next`||e===`mvp`?e:t;(r===`next`||r===`mvp`)&&a(r)}return{scenario:r,isNext:i,setScenario:a,hydrate:o}}export{r as t};
