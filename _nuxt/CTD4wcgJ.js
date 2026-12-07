@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{M as e,d as t}from"#entry";import{r as n}from"./U1xHbR_Y.js";var r=[`brc`],i=t(`preview`,()=>{let t=n(`kl-preview-scale`,`growth`),i=e(()=>t.value===`launch`?r:null);return{scale:t,publishedIds:i,isPublished:e=>!e||i.value===null||i.value.includes(e)}});export{i as t};
