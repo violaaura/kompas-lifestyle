@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{M as e,d as t}from"#entry";import{r as n}from"./U1xHbR_Y.js";var r=[`brc`],i=t(`preview`,()=>{let t=n(`kl-preview-scale`,`growth`),i=n(`kl-preview-phase`,`mvp`);{let e=new URLSearchParams(window.location.search).get(`fase`);(e===`mvp`||e===`next`)&&(i.value=e)}let a=e(()=>t.value===`launch`?r:null);return{scale:t,phase:i,publishedIds:a,isPublished:e=>!e||a.value===null||a.value.includes(e)}});export{i as t};
