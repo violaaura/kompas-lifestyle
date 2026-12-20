@@ -1,0 +1,575 @@
+{
+  "programs": [
+    {
+      "id": "brc-monthly-run",
+      "slug": "monthly-run",
+      "communityId": "brc",
+      "title": "BRC Monthly Run",
+      "category": "run",
+      "categoryLabel": "Lari",
+      "cadence": "Sebulan sekali",
+      "popular": true,
+      "cover": {
+        "src": "photo-1761064039797-837fc97e5c86",
+        "alt": "Pelari melintasi jalan kota",
+        "page": "https://unsplash.com/photos/runners-race-down-a-city-street-4w7ZrIh48mo"
+      },
+      "summary": "Run utama BRC yang dikurasi. Satu run, satu stempel passport.",
+      "description": "BRC Monthly Run adalah kegiatan inti BRC. Pendaftaran dibuka lewat dua jalur: registrasi umum yang dikurasi, dan kuota khusus member dengan sistem siapa cepat dia dapat.",
+      "whatToExpect": [
+        "Check-in resmi sesuai call time",
+        "Lari bersama pacer dan crew",
+        "Stempel passport dari Crew",
+        "Pencatatan Vol. dan tanggal"
+      ]
+    },
+    {
+      "id": "brc-coaching",
+      "slug": "coaching-session",
+      "communityId": "brc",
+      "title": "Coaching Session",
+      "category": "training",
+      "categoryLabel": "Latihan",
+      "cadence": "",
+      "popular": true,
+      "cover": {
+        "src": "photo-1513593771513-7b58b6c4af38",
+        "alt": "Dua pelari di taman",
+        "page": "https://unsplash.com/photos/two-men-running-at-park-V62UrdknDCA"
+      },
+      "summary": "Sesi latihan teknik bersama coach: form, cadence, dan pernapasan.",
+      "description": "Sesi latihan kelompok kecil untuk memperbaiki teknik lari.",
+      "whatToExpect": [
+        "Pemanasan dinamis",
+        "Drill teknik",
+        "Latihan interval ringan",
+        "Evaluasi singkat"
+      ]
+    },
+    {
+      "id": "brc-clinic",
+      "slug": "running-clinic",
+      "communityId": "brc",
+      "title": "Running Clinic",
+      "category": "workshop",
+      "categoryLabel": "Klinik",
+      "cadence": "",
+      "cover": {
+        "src": "photo-1593431763017-c689a61b729a",
+        "alt": "Peregangan kaki di atas matras",
+        "page": "https://unsplash.com/photos/woman-stretching-leg-on-workout-mat-CBHwsbwpTKA"
+      },
+      "summary": "Kelas pengetahuan: pencegahan cedera, nutrisi, dan pemulihan.",
+      "description": "Clinic berformat diskusi dan praktik bersama praktisi.",
+      "whatToExpect": [
+        "Materi dari praktisi",
+        "Praktik mobilitas",
+        "Sesi tanya jawab"
+      ]
+    },
+    {
+      "id": "brc-race-prep",
+      "slug": "race-preparation",
+      "communityId": "brc",
+      "title": "Race Preparation",
+      "category": "training",
+      "categoryLabel": "Latihan",
+      "cadence": "",
+      "cover": {
+        "src": "photo-1551927336-09d50efd69cd",
+        "alt": "Empat pelari di jalan aspal",
+        "page": "https://unsplash.com/photos/four-men-running-on-asphalt-floor-CYOFvtpOIpU"
+      },
+      "summary": "Program persiapan race bertahap untuk yang mengincar 10K hingga half marathon.",
+      "description": "Keikutsertaan di program ini tidak terkait dengan jaminan slot race mana pun.",
+      "whatToExpect": [
+        "Rencana latihan mingguan",
+        "Long run bersama"
+      ]
+    },
+    {
+      "id": "brc-gathering",
+      "slug": "community-gathering",
+      "communityId": "brc",
+      "title": "Community Gathering",
+      "category": "gathering",
+      "categoryLabel": "Kumpul",
+      "cadence": "",
+      "popular": true,
+      "cover": {
+        "src": "photo-1582298538104-fe2e74c27f59",
+        "alt": "Empat teman tertawa dan tos di atas meja kopi",
+        "page": "https://unsplash.com/photos/four-friends-laughing-and-high-fiving-over-coffee-l_ExpFwwOEg"
+      },
+      "summary": "Kumpul tanpa lari: kenalan, ngobrol, dan merayakan perjalanan bareng.",
+      "description": "Ruang untuk saling mengenal di luar rute.",
+      "whatToExpect": [
+        "Sesi berbagi cerita",
+        "Pengakuan milestone member",
+        "Kolaborasi kreatif"
+      ]
+    },
+    {
+      "id": "brc-run-write",
+      "slug": "run-and-write",
+      "communityId": "brc",
+      "title": "Run & Write",
+      "category": "culture",
+      "categoryLabel": "Bercerita",
+      "cadence": "",
+      "cover": {
+        "src": "photo-1772690445981-78b22eacda4b",
+        "alt": "Diskusi panel dengan penonton",
+        "page": "https://unsplash.com/photos/panel-discussion-with-speakers-and-audience-at-a-table-3BwoM8zNYwo"
+      },
+      "summary": "Lari pendek lalu menulis “why” kamu bersama jurnalis Kompas.",
+      "description": "",
+      "whatToExpect": [
+        "Easy run 3–5 km",
+        "Sesi menulis terpandu",
+        "Berbagi cerita (opsional)"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "brc-v01",
+      "slug": "brc-monthly-run-vol-01",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.01",
+      "kind": "Monthly Run",
+      "startsAt": "2025-11-09T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "Sari Pacific Jakarta",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1502224562085-639556652f33",
+        "alt": "Siluet pelari di jalan",
+        "page": "https://unsplash.com/photos/silhouette-photo-of-a-person-running-on-road-JnoNcfFwrNA"
+      },
+      "photoSearch": "bib",
+      "stats": "700+ pendaftar · 150 pelari",
+      "gallery": [
+        {
+          "src": "photo-1502224562085-639556652f33",
+          "alt": "Siluet pelari di jalan",
+          "page": "https://unsplash.com/photos/silhouette-photo-of-a-person-running-on-road-JnoNcfFwrNA"
+        },
+        {
+          "src": "photo-1758506971661-33fe941ca1e2",
+          "alt": "Pelari menyeberang di zebra cross",
+          "page": "https://unsplash.com/photos/man-running-across-a-crosswalk-with-motion-blur-R0D4R4TKwiw"
+        },
+        {
+          "src": "photo-1716237442727-85739bd947a6",
+          "alt": "Pemimpin lari di depan rombongan",
+          "page": "https://unsplash.com/photos/a-man-in-a-tank-top-and-sunglasses-standing-in-front-of-a-group-of-people-wkICnUXmeBY"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": false
+    },
+    {
+      "id": "brc-v02",
+      "slug": "brc-monthly-run-vol-02",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.02",
+      "kind": "Monthly Run",
+      "startsAt": "2025-12-21T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "Hutan Kota by Plataran",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1739368732843-800f36a9b7d0",
+        "alt": "Kelompok lari di tepi sungai",
+        "page": "https://unsplash.com/photos/a-group-of-people-running-down-a-street-next-to-a-river-k27fjLXCuuo"
+      },
+      "photoSearch": "bib",
+      "stats": "3.000+ pendaftar · 175 pelari",
+      "gallery": [
+        {
+          "src": "photo-1739368732843-800f36a9b7d0",
+          "alt": "Kelompok lari di tepi sungai",
+          "page": "https://unsplash.com/photos/a-group-of-people-running-down-a-street-next-to-a-river-k27fjLXCuuo"
+        },
+        {
+          "src": "photo-1644293230796-739c37cf4ffd",
+          "alt": "Lari di antara pepohonan",
+          "page": "https://unsplash.com/photos/a-person-running-in-the-woods-with-trees-in-the-background-E9PdTVfEujI"
+        },
+        {
+          "src": "photo-1614660762109-bb0157fcbd7d",
+          "alt": "Lari di lapangan tanah",
+          "page": "https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-brown-field-ahqvewiuTe4"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": false
+    },
+    {
+      "id": "brc-v03",
+      "slug": "brc-monthly-run-vol-03",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.03",
+      "kind": "Monthly Run",
+      "startsAt": "2026-01-25T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "Sari Pacific Jakarta",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1502904550040-7534597429ae",
+        "alt": "Pelari berlatih di lintasan stadion",
+        "page": "https://unsplash.com/photos/group-of-people-running-on-stadium-atSaEOeE8Nk"
+      },
+      "photoSearch": "bib",
+      "stats": "1.000+ pendaftar · 300 pelari",
+      "gallery": [
+        {
+          "src": "photo-1502904550040-7534597429ae",
+          "alt": "Pelari berlatih di lintasan stadion",
+          "page": "https://unsplash.com/photos/group-of-people-running-on-stadium-atSaEOeE8Nk"
+        },
+        {
+          "src": "photo-1791531962146-16cc7a67ff72",
+          "alt": "Dua pelari tersenyum di depan stadion",
+          "page": "https://unsplash.com/photos/two-men-jogging-near-stadium-00-F0mix4Qs"
+        },
+        {
+          "src": "photo-1744706908605-ac30eb45f98c",
+          "alt": "Pelari bergerak dengan latar kabur",
+          "page": "https://unsplash.com/photos/a-runner-is-captured-in-motion-with-a-blurred-background-TVTwrKyM0ik"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": false
+    },
+    {
+      "id": "brc-v04",
+      "slug": "brc-monthly-run-vol-04",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.04",
+      "kind": "Monthly Run",
+      "startsAt": "2026-04-26T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "Shangri-La Jakarta · StrongHER Together",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1683194613814-6929a919c1fb",
+        "alt": "Tiga teman lari bersama",
+        "page": "https://unsplash.com/photos/three-people-out-for-a-run-together-5lVJjm1w3HA"
+      },
+      "photoSearch": "bib",
+      "stats": "1.000+ pendaftar · 224 pelari",
+      "gallery": [
+        {
+          "src": "photo-1683194613814-6929a919c1fb",
+          "alt": "Tiga teman lari bersama",
+          "page": "https://unsplash.com/photos/three-people-out-for-a-run-together-5lVJjm1w3HA"
+        },
+        {
+          "src": "photo-1787155403828-888f5a61696e",
+          "alt": "Pelari bertopi kuning di jalan kota",
+          "page": "https://unsplash.com/photos/woman-running-on-city-street-Cybj4zxuydE"
+        },
+        {
+          "src": "photo-1540539234-c14a20fb7c7b",
+          "alt": "Sekelompok pelari di tepi pantai",
+          "page": "https://unsplash.com/photos/men-and-women-running-on-sea-shore-c59hEeerAaI"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": false
+    },
+    {
+      "id": "brc-v05",
+      "slug": "brc-monthly-run-vol-05",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.05",
+      "kind": "Monthly Run",
+      "startsAt": "2026-06-21T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "Park Royal Serviced Suites",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1551927336-09d50efd69cd",
+        "alt": "Empat pelari di jalan aspal",
+        "page": "https://unsplash.com/photos/four-men-running-on-asphalt-floor-CYOFvtpOIpU"
+      },
+      "photoSearch": "bib",
+      "stats": "750+ pendaftar · 180 pelari",
+      "gallery": [
+        {
+          "src": "photo-1551927336-09d50efd69cd",
+          "alt": "Empat pelari di jalan aspal",
+          "page": "https://unsplash.com/photos/four-men-running-on-asphalt-floor-CYOFvtpOIpU"
+        },
+        {
+          "src": "photo-1790337424322-79b637ff068e",
+          "alt": "Dua pelari peregangan di dermaga",
+          "page": "https://unsplash.com/photos/runners-stretching-on-wooden-pier-8w-5SoIGdTM"
+        },
+        {
+          "src": "photo-1790337429778-48873ad14beb",
+          "alt": "Dua pelari dengan nomor BIB",
+          "page": "https://unsplash.com/photos/two-runners-in-yellow-athletic-shirts-0v4RRh5IbKs"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": false
+    },
+    {
+      "id": "brc-v06",
+      "slug": "brc-monthly-run-vol-06",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.06",
+      "kind": "Monthly Run",
+      "startsAt": "2026-07-24T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "JS Luwansa Hotel & Convention Center",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1760315972424-1637530daead",
+        "alt": "Rombongan pelari di sebuah maraton",
+        "page": "https://unsplash.com/photos/a-group-of-runners-participating-in-a-marathon-race-laxDhpYqZZc"
+      },
+      "photoSearch": "bib",
+      "stats": "700+ pendaftar · 160 pelari",
+      "gallery": [
+        {
+          "src": "photo-1760315972424-1637530daead",
+          "alt": "Rombongan pelari di sebuah maraton",
+          "page": "https://unsplash.com/photos/a-group-of-runners-participating-in-a-marathon-race-laxDhpYqZZc"
+        },
+        {
+          "src": "photo-1683111124427-650aff5592a8",
+          "alt": "Pemanasan bersama sebelum lari",
+          "page": "https://unsplash.com/photos/three-people-stretch-before-a-run-on-a-rainy-day-ob3Jmh3r3KU"
+        },
+        {
+          "src": "photo-1607962837359-5e7e89f86776",
+          "alt": "Pelari berkaus hitam di jalan siang hari",
+          "page": "https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ"
+        },
+        {
+          "src": "photo-1452626038306-9aae5e071dd3",
+          "alt": "Pelari menyusuri jalan pagi",
+          "page": "https://unsplash.com/photos/people-running-on-road-during-daytime-NPFu4GfFZ7E"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": false
+    },
+    {
+      "id": "brc-v07",
+      "slug": "brc-monthly-run-vol-07",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.07",
+      "kind": "Monthly Run",
+      "startsAt": "2026-09-20T05:30:00+07:00",
+      "timeLabel": "Call time dikirim ke peserta terpilih",
+      "location": "Pullman Jakarta Indonesia Thamrin",
+      "city": "Jakarta",
+      "summary": "Satu run, satu stempel passport.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Selesai",
+        "detail": "Run sudah berlangsung."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "past",
+      "cover": {
+        "src": "photo-1590333748338-d629e4564ad9",
+        "alt": "Pelari di jalan aspal pada siang hari",
+        "page": "https://unsplash.com/photos/people-running-on-gray-asphalt-road-during-daytime-Y0woUmyxGrw"
+      },
+      "photoSearch": "bib",
+      "stats": "180 pelari",
+      "storySlug": "recap-monthly-run-vol-12",
+      "gallery": [
+        {
+          "src": "photo-1590333748338-d629e4564ad9",
+          "alt": "Pelari di jalan aspal pada siang hari",
+          "page": "https://unsplash.com/photos/people-running-on-gray-asphalt-road-during-daytime-Y0woUmyxGrw"
+        },
+        {
+          "src": "photo-1790336856861-f6f9925656c2",
+          "alt": "Peregangan di dek kota",
+          "page": "https://unsplash.com/photos/woman-stretching-on-city-deck-IxHnry8-GXo"
+        },
+        {
+          "src": "photo-1513593771513-7b58b6c4af38",
+          "alt": "Dua pelari di taman",
+          "page": "https://unsplash.com/photos/two-men-running-at-park-V62UrdknDCA"
+        },
+        {
+          "src": "photo-1593431763017-c689a61b729a",
+          "alt": "Peregangan kaki di atas matras",
+          "page": "https://unsplash.com/photos/woman-stretching-leg-on-workout-mat-CBHwsbwpTKA"
+        },
+        {
+          "src": "photo-1705468616275-616b7c01d317",
+          "alt": "Pelari malam dengan cahaya kota",
+          "page": "https://unsplash.com/photos/a-blurry-photo-of-a-man-running-at-night-jlphfn0fk4A"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "highlight": true
+    },
+    {
+      "id": "brc-v08",
+      "slug": "brc-monthly-run-vol-08",
+      "communityId": "brc",
+      "organizer": "Blueprint Running Crew",
+      "programId": "brc-monthly-run",
+      "title": "BRC Monthly Run Vol.08",
+      "kind": "Monthly Run",
+      "startsAt": "2026-12-31T05:30:00+07:00",
+      "timeLabel": "Tanggal diumumkan BRC",
+      "location": "Four Seasons Jakarta · Run With Her",
+      "city": "Jakarta",
+      "summary": "Edisi berikutnya. Coming soon.",
+      "description": [
+        "Run bulanan BRC yang dikurasi. Peserta terpilih menerima akses dan QR code lewat akun member."
+      ],
+      "eligibility": [
+        "Registrasi umum dikurasi; member punya kuota khusus."
+      ],
+      "registration": {
+        "mode": "curated",
+        "label": "Ingatkan saya",
+        "detail": "Registrasi dibuka lewat kanal resmi BRC."
+      },
+      "access": [
+        "member-quota"
+      ],
+      "status": "soon",
+      "cover": {
+        "src": "photo-1540539234-c14a20fb7c7b",
+        "alt": "Pelari menyusuri tepi pantai",
+        "page": "https://unsplash.com/photos/men-and-women-running-on-sea-shore-c59hEeerAaI"
+      },
+      "photoSearch": "bib",
+      "stats": "",
+      "dateTba": true,
+      "highlight": false
+    }
+  ]
+}

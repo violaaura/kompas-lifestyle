@@ -1,0 +1,11 @@
+<!-- State memuat (sebelum aplikasi & konten JSON siap): bidang ivory + titik vermilion SIRKEL yang berdenyut -->
+<div class="sirkel-loading" role="status" aria-label="Memuat SIRKEL">
+  <span class="sirkel-loading__dot"></span>
+</div>
+<style>
+  html, body { margin: 0; background: #f6f4eb; }
+  .sirkel-loading { position: fixed; inset: 0; display: grid; place-items: center; background: #f6f4eb; }
+  .sirkel-loading__dot { width: 20px; height: 20px; border-radius: 9999px; background: #ff4123; animation: sirkel-pulse 1s ease-in-out infinite; }
+  @keyframes sirkel-pulse { 0%, 100% { transform: scale(0.7); opacity: 0.6; } 50% { transform: scale(1); opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .sirkel-loading__dot { animation: none; } }
+</style>

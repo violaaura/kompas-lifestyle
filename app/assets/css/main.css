@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+@font-face {
+  font-family: 'CustomFont';
+  src: url('/fonts/custom-font.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+/*
+ * Dropdown: hilangkan tampilan native browser supaya tinggi, padding, dan panah
+ * konsisten dengan input lain.
+ */
+@layer components {
+  select {
+    -webkit-appearance: none;
+    appearance: none;
+    padding-right: 2.75rem !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 16px;
+    cursor: pointer;
+  }
+}
+
+/*
+ * Blok warna solid (gradasi dihapus atas masukan).
+ * Nama kelas dipertahankan agar pemakaiannya tidak perlu diubah satu per satu.
+ */
+@layer components {
+  .kl-mesh { background: #f6f4eb; }
+  .kl-mesh-soft { background: #ece9dd; }
+  .kl-mesh-deep { background: #141414; }
+  .kl-gradient-text { color: #223ad5; }
+}
+
+/* Tinggi header Kompas.id (bar utama 48px + baris kanal) untuk offset elemen sticky & anchor */
+:root { --kl-header: 98px; }
+/* Gaya display (dulu Anton di BRC Passport): Plus Jakarta Sans ExtraBold yang dirapatkan */
+.font-anton { font-weight: 800; letter-spacing: -0.02em; }
+.scroll-mt-header { scroll-margin-top: calc(var(--kl-header) + 72px); }
+/* Baris geser horizontal (tab, chip, strip kartu): sembunyikan scrollbar, tetap bisa digeser */
+.overflow-x-auto { scrollbar-width: none; }
+.overflow-x-auto::-webkit-scrollbar { display: none; }
+
+
+/* Reveal saat discroll (directive v-reveal): naik pelan + muncul, sekali saja. Mati untuk reduced-motion. */
+/* Memakai properti `translate` (bukan `transform`) supaya tidak bentrok dengan utilitas hover/translate Tailwind */
+.kl-reveal { opacity: 0; translate: 0 24px; transition: opacity .7s cubic-bezier(.2,.7,.2,1) var(--kl-reveal-delay, 0ms), translate .7s cubic-bezier(.2,.7,.2,1) var(--kl-reveal-delay, 0ms), background-color .3s ease-out, color .3s ease-out, border-color .3s ease-out; }
+.kl-reveal.is-shown { opacity: 1; translate: none; }
+@media (prefers-reduced-motion: reduce) {
+  .kl-reveal { opacity: 1; translate: none; transition: none; }
+}
+
+/* Gambar: terbuka dari bawah ke atas saat masuk layar (v-reveal:image) */
+.kl-reveal-img { clip-path: inset(0 0 14% 0 round 16px); opacity: .001; transition: clip-path 1s cubic-bezier(.2,.7,.2,1) var(--kl-reveal-delay, 0ms), opacity .6s ease-out var(--kl-reveal-delay, 0ms); }
+.kl-reveal-img.is-shown { clip-path: inset(0 0 0 0 round 16px); opacity: 1; }
+/* Foto memudar masuk setelah selesai dimuat (bukan muncul tiba-tiba) */
+.kl-img { transition: opacity .6s ease-out, transform .5s cubic-bezier(.2,.7,.2,1), filter .5s cubic-bezier(.2,.7,.2,1); }
+.kl-img:not(.is-loaded) { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .kl-reveal-img { clip-path: none; opacity: 1; transition: none; }
+  .kl-img:not(.is-loaded) { opacity: 1; }
+}
+
+/* Aksen garis bergelombang di bawah judul (BaseSquiggle): tergambar saat judul muncul */
+.kl-squiggle path {
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  transition: stroke-dashoffset 900ms cubic-bezier(.3, .7, .4, 1) 250ms;
+}
+.is-shown .kl-squiggle path,
+.kl-squiggle.is-shown path,
+.kl-squiggle.is-static path { stroke-dashoffset: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .kl-squiggle path { transition: none; stroke-dashoffset: 0; }
+}

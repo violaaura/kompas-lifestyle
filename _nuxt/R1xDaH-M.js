@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{b as e}from"#entry";function t(t){let n=globalThis.__KL_ASSETS__,r=`/${t.replace(/^\//,``)}`;return n?.[r]?n[r]:`${(e().app.baseURL||`/`).replace(/\/$/,``)}/${t.replace(/^\//,``)}`}export{t};

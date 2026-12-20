@@ -1,0 +1,305 @@
+{
+  "join": {
+    "who": "Siapa pun yang ingin lari dengan makna. Kurasi melihat aktivitas larimu, atau ceritamu tentang kenapa kamu ingin berlari.",
+    "mechanism": "Ada dua jalur masuk ke BRC Monthly Run: registrasi umum dan registrasi member.",
+    "steps": [
+      {
+        "title": "Registrasi umum",
+        "body": "Daftar ke BRC Monthly Run. Terpilih di registrasi umum? Kamu ikut monthly run bulan itu. Kurasi melihat aktivitas lari atau ceritamu."
+      },
+      {
+        "title": "Registrasi member",
+        "body": "Member mendapat kuota khusus. Siapa cepat mendaftar, dia yang masuk (first come, first served)."
+      },
+      {
+        "title": "Ikut & check-in",
+        "body": "Selesaikan check-in resmi di lokasi, minta Crew menstempel passport, lalu tulis Vol. dan tanggalnya."
+      },
+      {
+        "title": "Active Member",
+        "body": "Member menjadi Active Member setelah menyelesaikan 3 BRC Monthly Run. Partisipasi dicatat dan diverifikasi oleh BRC."
+      },
+      {
+        "title": "Jersey member",
+        "body": "Jersey member diberikan setelah milestone terverifikasi. Jersey tidak dapat dipindahtangankan."
+      }
+    ],
+    "notes": [
+      "Registrasi tidak otomatis menjamin terpilih untuk setiap BRC Monthly Run.",
+      "Kuota member berbeda dari registrasi umum, dan tetap berbasis siapa cepat dia dapat.",
+      "Passport tidak dapat dipindahtangankan."
+    ],
+    "pricingNote": "Model keanggotaan dan biaya masih dalam pembahasan. Belum ada harga yang ditetapkan."
+  },
+  "progression": {
+    "type": "stamps",
+    "label": "Attendance Passport",
+    "totalSlots": 36,
+    "milestoneAt": 3,
+    "milestoneLabel": "Active Member",
+    "steps": [
+      {
+        "title": "Check in",
+        "body": "Selesaikan check-in resmi di lokasi run."
+      },
+      {
+        "title": "Get stamped",
+        "body": "Minta Crew menstempel passport-mu."
+      },
+      {
+        "title": "Fill it in",
+        "body": "Tulis Vol. dan tanggalnya."
+      },
+      {
+        "title": "Reach 3",
+        "body": "Tiga run terverifikasi menjadikanmu Active Member."
+      }
+    ]
+  },
+  "subscription": {
+    "label": "Langganan BRC",
+    "summary": "Harga dan isi paket belum ditetapkan.",
+    "perks": [
+      {
+        "title": "Sesi khusus subscriber",
+        "body": "",
+        "confirmed": false
+      },
+      {
+        "title": "Benefit partner komunitas",
+        "body": "Konsep. Belum ada partner yang dikonfirmasi.",
+        "confirmed": false
+      },
+      {
+        "title": "Konten & cerita pilihan",
+        "body": "Konsep: tulisan dan dokumentasi pilihan dari Kompas.",
+        "confirmed": false
+      }
+    ],
+    "note": "Langganan tidak mengubah status Active Member. Active Member tetap diraih lewat 3 BRC Monthly Run terverifikasi. Langganan hanya berlaku di BRC."
+  },
+  "memberBenefits": [
+    {
+      "id": "mb-subscription",
+      "icon": "lucide:newspaper",
+      "title": "Paket dengan langganan Kompas.id",
+      "body": "Membership bisa dipaketkan dengan langganan digital Kompas.id.",
+      "link": {
+        "label": "Lihat langganan",
+        "href": "https://www.kompas.id/berlangganan",
+        "external": true
+      }
+    },
+    {
+      "id": "mb-coach",
+      "icon": "lucide:dumbbell",
+      "title": "Latihan bareng coach",
+      "body": "Sesi latihan terjadwal bersama coach, mulai dari Coaching Session BRC.",
+      "link": {
+        "label": "Lihat Coaching Session",
+        "href": "/communities/brc/activities/coaching-session"
+      }
+    },
+    {
+      "id": "mb-urbana",
+      "icon": "lucide:book-open",
+      "title": "Bacaan Urbana",
+      "body": "Tulisan gaya hidup pilihan dari Urbana Kompas.id, sesuai minatmu.",
+      "link": {
+        "label": "Buka Bacaan",
+        "href": "/articles"
+      }
+    },
+    {
+      "id": "mb-race",
+      "icon": "lucide:route",
+      "title": "Perencanaan race",
+      "body": "Kalender race, program persiapan, dan Race Preparation bersama komunitas.",
+      "note": "Tidak termasuk jaminan slot race mana pun, termasuk Borobudur Marathon dan The Ultimate 10K Series.",
+      "link": {
+        "label": "Lihat Race Preparation",
+        "href": "/communities/brc/activities/race-preparation"
+      }
+    },
+    {
+      "id": "mb-discount",
+      "icon": "lucide:ticket-percent",
+      "title": "Diskon partner & Gerai Kompas",
+      "body": "Potongan harga dari partner dan merchandise di Gerai Kompas untuk member.",
+      "note": "Besaran dan partner diumumkan kemudian.",
+      "link": {
+        "label": "Ke Gerai Kompas",
+        "href": "https://gerai.kompas.id/",
+        "external": true
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "b-brc-quota",
+      "communityId": "brc",
+      "source": "community",
+      "confirmed": true,
+      "title": "Kuota registrasi member",
+      "body": "Member mendapat kuota khusus BRC Monthly Run. Siapa cepat mendaftar, dia yang masuk."
+    },
+    {
+      "id": "b-brc-passport",
+      "communityId": "brc",
+      "source": "community",
+      "confirmed": true,
+      "title": "Attendance passport",
+      "body": "Passport berisi 36 slot stempel untuk mencatat setiap run terverifikasi."
+    }
+  ],
+  "rewards": [
+    {
+      "id": "r-brc-active",
+      "communityId": "brc",
+      "kind": "achievement",
+      "confirmed": true,
+      "threshold": 3,
+      "title": "Active Member",
+      "body": "Status yang diraih setelah 3 BRC Monthly Run terverifikasi.",
+      "requirement": "3 Monthly Run terverifikasi"
+    },
+    {
+      "id": "r-brc-jersey",
+      "communityId": "brc",
+      "kind": "community",
+      "confirmed": true,
+      "threshold": 3,
+      "title": "Jersey Member BRC",
+      "body": "Diberikan setelah milestone Active Member terverifikasi. Tidak dapat dipindahtangankan.",
+      "requirement": "Milestone Active Member terverifikasi"
+    },
+    {
+      "id": "r-brc-coaching",
+      "communityId": "brc",
+      "kind": "experience",
+      "confirmed": false,
+      "threshold": 6,
+      "title": "Sesi coaching eksklusif",
+      "body": "Konsep reward pengalaman untuk member yang konsisten hadir.",
+      "requirement": "Konsep: 6 run terverifikasi"
+    },
+    {
+      "id": "r-brc-recognition",
+      "communityId": "brc",
+      "kind": "community",
+      "confirmed": false,
+      "threshold": 12,
+      "title": "Pengakuan 12 Run",
+      "body": "Konsep pengakuan di Community Gathering untuk member dengan 12 run.",
+      "requirement": "Konsep: 12 run terverifikasi"
+    },
+    {
+      "id": "r-brc-partner",
+      "communityId": "brc",
+      "kind": "partner",
+      "confirmed": false,
+      "threshold": null,
+      "title": "Voucher partner",
+      "body": "Konsep reward dari brand partner. Belum ada partner yang dikonfirmasi.",
+      "requirement": "Konsep: ditentukan bersama partner"
+    }
+  ],
+  "guide": {
+    "voice": "More than a running community. It’s a movement.",
+    "about": "Blueprint Running Crew (BRC) by Kompas menghubungkan lari dengan lifestyle, wellness, storytelling, kreativitas, budaya, dan kolaborasi. Curated monthly runs, one sense of belonging.",
+    "values": [
+      {
+        "title": "Value-driven movement",
+        "body": "Running is more than just a sport. It’s a reflection of life."
+      },
+      {
+        "title": "Storytelling culture",
+        "body": "Every step holds a story, and every member has a space to share."
+      },
+      {
+        "title": "Inclusive community",
+        "body": "Different pace, one purpose."
+      }
+    ],
+    "routines": [
+      {
+        "title": "BRC Monthly Run",
+        "cadence": "Sebulan sekali · dikurasi",
+        "body": "Run bulanan di venue partner yang berbeda tiap edisi. Satu run, satu stempel passport.",
+        "programId": "brc-monthly-run"
+      },
+      {
+        "title": "Training",
+        "cadence": "Coming soon",
+        "body": "Rencana latihan komunitas, divalidasi coach BRC.",
+        "soon": true
+      }
+    ],
+    "howTo": [
+      {
+        "title": "Registrasi umum",
+        "body": "Dikurasi dari aktivitas larimu, atau ceritamu kenapa ingin berlari."
+      },
+      {
+        "title": "Kuota member",
+        "body": "Member dapat kuota khusus. Siapa cepat mendaftar, dia yang masuk."
+      },
+      {
+        "title": "Datang & check-in",
+        "body": "Peserta terpilih menerima akses dan QR code lewat akun member."
+      }
+    ],
+    "milestone": {
+      "title": "3 run = Active Member",
+      "body": "Satu run, satu stempel passport. Setelah 3 BRC Monthly Run terverifikasi, kamu jadi Active Member dan menerima jersey member (tidak dapat dipindahtangankan)."
+    },
+    "rules": [
+      "Respect every pace. Beri ruang untuk member baru.",
+      "Tanpa pelecehan, perundungan, diskriminasi, atau kekerasan.",
+      "Ikuti rute dan arahan pacer atau crew.",
+      "Jangan berhenti mendadak di barisan lari; menepi dulu dengan aman.",
+      "Ikuti check-in resmi dan call time.",
+      "Tag @blueprintruncrew dan #RunWithMeaning. Minta izin sebelum memakai cerita orang lain."
+    ],
+    "faq": [
+      {
+        "q": "Gimana cara ikut Monthly Run?",
+        "a": "Ada dua jalur: registrasi umum (hanya peserta terpilih yang ikut) dan kuota khusus member (first come, first serve)."
+      },
+      {
+        "q": "Kurasinya seperti apa?",
+        "a": "BRC melihat aktivitas larimu atau ceritamu kenapa berlari. Mendaftar tidak otomatis menjamin terpilih."
+      },
+      {
+        "q": "Di mana aku sign in dan dapat QR code?",
+        "a": "Member terpilih masuk dengan akun member terdaftar. Akses registrasi dan QR code dikirim lewat akun itu."
+      },
+      {
+        "q": "Stempel passport buat apa?",
+        "a": "Passport mencatat satu stempel untuk setiap BRC run yang kamu ikuti. Kehadiran dicatat dan diverifikasi BRC."
+      },
+      {
+        "q": "Gimana jadi Active Member?",
+        "a": "Selesaikan tiga BRC Monthly Run. Setelah milestone terverifikasi, kamu menerima jersey member. Membership tidak dapat dipindahtangankan."
+      },
+      {
+        "q": "Kalau aku nggak bisa datang?",
+        "a": "Kabari tim BRC secepatnya. Tidak hadir berulang tanpa kabar bisa memengaruhi kesempatan ikut kegiatan BRC berikutnya."
+      },
+      {
+        "q": "Kalau cedera atau ada yang butuh bantuan?",
+        "a": "Pelankan atau berhenti bila perlu, jangan memaksa saat cedera. Beri tahu crew kalau kamu atau pelari lain butuh bantuan."
+      },
+      {
+        "q": "Kalau ada yang melanggar aturan?",
+        "a": "Tergantung konteks dan dampaknya, BRC dapat mengingatkan, memberi peringatan, membatasi, atau mengeluarkan pelanggar."
+      }
+    ],
+    "draft": false,
+    "motto": "Show up · Connect · Contribute · Belong",
+    "social": {
+      "label": "@blueprintruncrew",
+      "url": "https://www.instagram.com/blueprintruncrew/"
+    }
+  }
+}
