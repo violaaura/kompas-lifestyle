@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(e,t,n){return{src:e,alt:n,page:`https://unsplash.com/photos/${t}`}}var t={runRiver:e(`photo-1739368732843-800f36a9b7d0`,`a-group-of-people-running-down-a-street-next-to-a-river-k27fjLXCuuo`,`Kelompok lari di tepi sungai`),cafeFour:e(`photo-1790749870680-9f1918813d91`,`people-talking-at-cafe-table-U53SkA9ds7E`,`Empat orang mengobrol sambil minum kopi`),panelTalk:e(`photo-1772690445981-78b22eacda4b`,`panel-discussion-with-speakers-and-audience-at-a-table-3BwoM8zNYwo`,`Diskusi panel dengan penonton`)};export{t};

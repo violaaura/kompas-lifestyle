@@ -1,0 +1,174 @@
+{
+  "values": [
+    {
+      "title": "Value-driven movement",
+      "body": "Lari lebih dari sekadar olahraga. Lari adalah cerminan hidup."
+    },
+    {
+      "title": "Storytelling culture",
+      "body": "Setiap langkah punya cerita, dan setiap member punya ruang untuk berbagi."
+    },
+    {
+      "title": "Inclusive community",
+      "body": "Different pace, one purpose. Satu semangat, satu arah, satu tujuan: tumbuh bersama."
+    }
+  ],
+  "guidelines": [
+    {
+      "id": "conduct",
+      "label": "Sikap & Etika",
+      "headline": "Respect every pace.",
+      "rules": [
+        {
+          "title": "Beri ruang",
+          "body": "Beri ruang untuk member baru. Tidak ada pelecehan, intimidasi, perundungan, atau diskriminasi. Hindari konflik yang tidak perlu."
+        },
+        {
+          "title": "Ikuti rute",
+          "body": "Ikuti rute dan instruksi pacer / crew."
+        },
+        {
+          "title": "Jangan berhenti mendadak",
+          "body": "Jangan tiba-tiba berhenti di barisan lari; kalau harus berhenti, menepi dengan aman."
+        },
+        {
+          "title": "Beri jalan",
+          "body": "Hormati pejalan kaki dan pengguna jalan lain. Jangan menghalangi atau mengganggu pelari lain."
+        },
+        {
+          "title": "Saling jaga",
+          "body": "Jika ada yang butuh bantuan, beri tahu Crew."
+        }
+      ]
+    },
+    {
+      "id": "attendance",
+      "label": "Kehadiran",
+      "headline": "Show up means show up.",
+      "rules": [
+        {
+          "title": "Register",
+          "body": "Daftar hanya jika kamu benar-benar berniat hadir."
+        },
+        {
+          "title": "Tidak bisa datang?",
+          "body": "Kabari tim BRC sedini mungkin."
+        },
+        {
+          "title": "No-show",
+          "body": "No-show berulang tanpa pemberitahuan dapat memengaruhi kelayakan untuk curated run berikutnya."
+        },
+        {
+          "title": "Check-in",
+          "body": "Selalu selesaikan check-in resmi, dan ikuti call time acara."
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "label": "Konten & Media Sosial",
+      "headline": "Tell stories. Don’t create problems.",
+      "rules": [
+        {
+          "title": "Jaga kerahasiaan",
+          "body": "Jangan memublikasikan informasi acara yang rahasia atau belum diumumkan, data pribadi member lain, percakapan privat, atau konten yang menyalahartikan BRC atau Kompas."
+        },
+        {
+          "title": "Minta izin dulu",
+          "body": "Tanyakan sebelum memakai cerita orang lain: foto close-up, kutipan, informasi pribadi atau sensitif."
+        }
+      ],
+      "note": "@blueprintruncrew · #RunWithMeaning"
+    },
+    {
+      "id": "safety",
+      "label": "Keselamatan",
+      "headline": "Know your limits.",
+      "rules": [
+        {
+          "title": "Kenali batasmu",
+          "body": "Pastikan kondisimu fit untuk aktivitas. Pelankan atau berhenti bila perlu. Jangan memaksakan diri saat cedera."
+        },
+        {
+          "title": "Lapor ke Crew",
+          "body": "Segera beri tahu Crew jika kamu atau pelari lain butuh bantuan."
+        },
+        {
+          "title": "Ikuti instruksi resmi",
+          "body": "Ikuti instruksi resmi jika rute, waktu, atau aktivitas berubah."
+        }
+      ],
+      "note": "BRC tidak menerima: pelecehan, perundungan, diskriminasi, kekerasan, pelecehan seksual, ancaman, tindakan yang sengaja membahayakan, dan penyalahgunaan identitas BRC."
+    },
+    {
+      "id": "accountability",
+      "label": "Tanggung Jawab",
+      "headline": "When rules are broken.",
+      "rules": [
+        {
+          "title": "01 Remind",
+          "body": "Mengingatkan member tentang aturan."
+        },
+        {
+          "title": "02 Warn",
+          "body": "Memberikan peringatan resmi."
+        },
+        {
+          "title": "03 Restrict",
+          "body": "Membatasi sementara partisipasi di aktivitas tertentu."
+        },
+        {
+          "title": "04 Remove",
+          "body": "Mengakhiri membership / partisipasi Crew untuk kasus serius atau berulang."
+        }
+      ],
+      "note": "BRC dapat menilai setiap situasi berdasarkan konteks, tingkat keparahan, dan dampaknya pada komunitas."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa itu BRC?",
+      "a": "Blueprint Running Crew (BRC) by Kompas lebih dari sekadar komunitas. BRC adalah gerakan yang menghubungkan lari dengan gaya hidup, wellness, storytelling, kreativitas, budaya, dan kolaborasi."
+    },
+    {
+      "q": "Gimana cara ikut Monthly Run?",
+      "a": "Ada dua jalur:\n1. Registrasi umum — hanya pelari terpilih yang ikut run.\n2. Member mendapat kuota khusus: siapa cepat mendaftar, dia yang masuk (first come, first serve)."
+    },
+    {
+      "q": "Kurasinya seperti apa?",
+      "a": "BRC melihat aktivitas larimu atau ceritamu kenapa berlari. Registrasi tidak otomatis menjamin terpilih untuk BRC Monthly Run."
+    },
+    {
+      "q": "Di mana aku sign in dan dapat QR code?",
+      "a": "Member terpilih masuk dengan akun member yang terdaftar. Akses registrasi dan QR code dikirim lewat akun itu."
+    },
+    {
+      "q": "Stempel passport buat apa?",
+      "a": "Passport berisi satu stempel untuk setiap BRC run yang kamu ikuti. Partisipasimu dicatat dan diverifikasi oleh BRC."
+    },
+    {
+      "q": "Gimana jadi Active Member?",
+      "a": "Selesaikan tiga BRC Monthly Run. Setelah milestone terverifikasi, kamu menerima jersey member BRC. Membership tidak dapat dipindahtangankan."
+    },
+    {
+      "q": "Kalau aku nggak bisa datang?",
+      "a": "Kabari tim BRC sedini mungkin. No-show berulang tanpa pemberitahuan dapat memengaruhi kelayakan untuk kegiatan BRC berikutnya yang dikurasi."
+    },
+    {
+      "q": "Aturan dasarnya apa?",
+      "a": "Respect every pace. Beri ruang untuk member baru.\nTanpa pelecehan, perundungan, diskriminasi, atau kekerasan.\nIkuti rute dan instruksi pacer atau crew.\nJangan berhenti mendadak di barisan lari; kalau perlu berhenti, menepi dulu dengan aman.\nSelesaikan check-in resmi dan ikuti call time."
+    },
+    {
+      "q": "Gimana cara share run-ku?",
+      "a": "Tag @blueprintruncrew dan pakai #RunWithMeaning. Jangan memublikasikan informasi acara yang rahasia atau belum diumumkan, data pribadi member lain, atau percakapan privat. Minta izin sebelum memakai cerita orang lain."
+    },
+    {
+      "q": "Kalau cedera atau ada yang butuh bantuan?",
+      "a": "Pelankan atau berhenti bila perlu, jangan memaksakan diri saat cedera. Segera beri tahu Crew kalau kamu atau pelari lain butuh bantuan."
+    },
+    {
+      "q": "Kalau ada yang melanggar aturan?",
+      "a": "Tergantung konteks, tingkat keparahan, dan dampaknya pada komunitas, BRC dapat mengingatkan, memberi peringatan, membatasi, atau mengeluarkan pelanggar."
+    }
+  ]
+}

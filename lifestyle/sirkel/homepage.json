@@ -1,0 +1,387 @@
+{
+  "hero": {
+    "title": "Datang, kumpul, pulang bawa cerita.",
+    "highlight": "Temukan teman sehobi.",
+    "lede": "Komunitas, event, dan merchandise dari Kompas. Semuanya ada di sini.",
+    "image": {
+      "src": "https://campaign.kompas.id/wp-content/uploads/2026/09/brc-members.webp",
+      "alt": "Member Blueprint Running Crew berkumpul setelah lari",
+      "page": "https://campaign.kompas.id/brc-member-hub/"
+    }
+  },
+  "events": [
+    {
+      "id": "borobudur-marathon",
+      "slug": "borobudur-marathon",
+      "communityId": null,
+      "organizer": "Harian Kompas",
+      "title": "Borobudur Marathon 2026",
+      "kind": "Marathon · 10K, 21K, 42K",
+      "startsAt": "2026-11-15T05:00:00+07:00",
+      "dateTba": false,
+      "timeLabel": "Minggu, 15 November 2026",
+      "location": "Kawasan Candi Borobudur",
+      "city": "Magelang",
+      "summary": "Edisi ke-10 bertema \"Decade of Legacy\": 10K, half marathon, dan marathon di kawasan Candi Borobudur.",
+      "description": [
+        "Bank Jateng Borobudur Marathon 2026 digelar Harian Kompas di kawasan Candi Borobudur, Magelang, dengan kuota 12.500 pelari.",
+        "Registrasi lewat sistem undian di kanal resmi penyelenggara. Membership komunitas tidak memberi jaminan slot."
+      ],
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Sudah berlangsung",
+        "detail": "Registrasi edisi 2026 sudah ditutup."
+      },
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke Borobudur Marathon.",
+      "access": [],
+      "status": "past",
+      "cover": {
+        "src": "photo-1780748528710-75dfc3e9c91f",
+        "alt": "Stupa Borobudur dengan pegunungan berkabut saat fajar",
+        "page": "https://unsplash.com/photos/ancient-stupas-at-borobudur-temple-with-misty-mountains-at-dawn-cUyNEN0nhzw"
+      },
+      "featured": true,
+      "gallery": [
+        {
+          "src": "photo-1620549146396-9024d914cd99",
+          "alt": "Arca Buddha di antara stupa Borobudur",
+          "page": "https://unsplash.com/photos/buddha-statue-at-borobudur-temple-KTHA8H_qpOw"
+        },
+        {
+          "src": "photo-1780748528710-75dfc3e9c91f",
+          "alt": "Stupa Borobudur dengan pegunungan berkabut saat fajar",
+          "page": "https://unsplash.com/photos/ancient-stupas-at-borobudur-temple-with-misty-mountains-at-dawn-cUyNEN0nhzw"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "photoSearch": "bib",
+      "stats": "12.500 pelari · 10K, 21K, 42K",
+      "highlight": true,
+      "portfolio": "Lari",
+      "officialUrl": "https://www.borobudurmarathon.com/"
+    },
+    {
+      "communityId": null,
+      "organizer": "Harian Kompas × Bank bjb",
+      "kind": "Race 10K · The Ultimate 10K Series",
+      "seriesId": "ultimate-10k-series",
+      "timeLabel": "Waktu start mengikuti pengumuman panitia",
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke race ini.",
+      "access": [],
+      "id": "u10k-bandoeng",
+      "slug": "bandoeng-10k-2026",
+      "seriesOrder": 1,
+      "title": "Bandoeng 10K",
+      "startsAt": "2026-05-17T05:00:00+07:00",
+      "location": "Venue sesuai situs resmi",
+      "city": "Bandung",
+      "summary": "Race pembuka The Ultimate 10K Series 2026.",
+      "description": [
+        "Bandoeng 10K membuka rangkaian The Ultimate 10K Series 2026 di Kota Bandung.",
+        "Detail rute dan hasil race mengikuti publikasi resmi penyelenggara."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Race selesai",
+        "detail": "Race sudah berlangsung. Lihat galeri dan liputannya."
+      },
+      "status": "past",
+      "cover": {
+        "src": "photo-1759674861540-afed9f86f94a",
+        "alt": "Pelari bergerak dalam sebuah lomba",
+        "page": "https://unsplash.com/photos/runners-in-motion-during-a-race-W2pBsQaT6FQ"
+      },
+      "gallery": [
+        {
+          "src": "photo-1759674861540-afed9f86f94a",
+          "alt": "Pelari bergerak dalam sebuah lomba",
+          "page": "https://unsplash.com/photos/runners-in-motion-during-a-race-W2pBsQaT6FQ"
+        },
+        {
+          "src": "photo-1758683658297-d7c2512dcb0a",
+          "alt": "Rombongan pelari di tengah race",
+          "page": "https://unsplash.com/photos/a-group-of-runners-in-a-marathon-race-dNle_4cOc38"
+        },
+        {
+          "src": "photo-1781029103015-bd978c26df57",
+          "alt": "Ratusan pelari di marathon kota",
+          "page": "https://unsplash.com/photos/hundreds-of-runners-participate-in-a-city-marathon-race-WivYzpzTJEQ"
+        },
+        {
+          "src": "photo-1600185365926-3a2ce3cdb9eb",
+          "alt": "Sepatu lari putih oranye",
+          "page": "https://unsplash.com/photos/white-and-orange-athletic-sneaker-LG88A2XgIXY"
+        },
+        {
+          "src": "photo-1602263515015-dd72f8e9f301",
+          "alt": "Pelari berkumpul di area start",
+          "page": "https://unsplash.com/photos/people-standing-on-gray-concrete-road-during-daytime-gilCd9_Jjv0"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "photoSearch": "bib",
+      "highlight": false,
+      "officialUrl": "https://bandoeng10k.com/"
+    },
+    {
+      "communityId": null,
+      "organizer": "Harian Kompas × Bank bjb",
+      "kind": "Race 10K · The Ultimate 10K Series",
+      "seriesId": "ultimate-10k-series",
+      "timeLabel": "Waktu start mengikuti pengumuman panitia",
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke race ini.",
+      "access": [],
+      "id": "u10k-suroboyo",
+      "slug": "suroboyo-10k-2026",
+      "seriesOrder": 2,
+      "title": "Suroboyo 10K",
+      "startsAt": "2026-06-07T05:00:00+07:00",
+      "location": "Venue sesuai situs resmi",
+      "city": "Surabaya",
+      "summary": "Race kedua The Ultimate 10K Series 2026.",
+      "description": [
+        "Suroboyo 10K adalah seri kedua, digelar di Kota Surabaya.",
+        "Detail rute dan hasil race mengikuti publikasi resmi penyelenggara."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Race selesai",
+        "detail": "Race sudah berlangsung. Lihat galeri dan liputannya."
+      },
+      "status": "past",
+      "cover": {
+        "src": "photo-1759674804375-3d0c038a0a6a",
+        "alt": "Pelari dengan efek gerak",
+        "page": "https://unsplash.com/photos/runners-in-a-race-with-motion-blur-OpDIYfAb4WQ"
+      },
+      "gallery": [
+        {
+          "src": "photo-1759674804375-3d0c038a0a6a",
+          "alt": "Pelari dengan efek gerak",
+          "page": "https://unsplash.com/photos/runners-in-a-race-with-motion-blur-OpDIYfAb4WQ"
+        },
+        {
+          "src": "photo-1761064039885-afa38ab58a21",
+          "alt": "Pelari di race kota",
+          "page": "https://unsplash.com/photos/runners-in-a-city-marathon-race-9bmzFkLt1r0"
+        },
+        {
+          "src": "photo-1783216509054-c69ca71b8f01",
+          "alt": "Rombongan pelari di race luar ruang",
+          "page": "https://unsplash.com/photos/a-large-group-of-people-running-a-race-outdoors-B7JiQdFwzTo"
+        },
+        {
+          "src": "photo-1501386761578-eac5c94b800a",
+          "alt": "Penonton bersorak di sebuah acara",
+          "page": "https://unsplash.com/photos/excited-crowd-cheering-at-concert-or-event-nPz8akkUmDI"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "photoSearch": "bib",
+      "highlight": false,
+      "officialUrl": "https://suroboyo10k.com/"
+    },
+    {
+      "communityId": null,
+      "organizer": "Harian Kompas × Bank bjb",
+      "kind": "Race 10K · The Ultimate 10K Series",
+      "seriesId": "ultimate-10k-series",
+      "timeLabel": "Waktu start mengikuti pengumuman panitia",
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke race ini.",
+      "access": [],
+      "id": "u10k-tangerang",
+      "slug": "tangerang-10k-2026",
+      "seriesOrder": 3,
+      "title": "Tangerang 10K",
+      "startsAt": "2026-09-13T05:00:00+07:00",
+      "location": "Venue sesuai situs resmi",
+      "city": "Tangerang",
+      "summary": "Race ketiga The Ultimate 10K Series 2026.",
+      "description": [
+        "Tangerang 10K adalah seri ketiga, digelar di Tangerang.",
+        "Detail rute dan hasil race mengikuti publikasi resmi penyelenggara."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Race selesai",
+        "detail": "Race sudah berlangsung. Lihat galeri dan liputannya."
+      },
+      "status": "past",
+      "cover": {
+        "src": "photo-1613936360976-8f35cf0e5461",
+        "alt": "Rombongan pelari di jalan aspal",
+        "page": "https://unsplash.com/photos/people-running-on-gray-asphalt-road-during-daytime-QDv-uBc-poY"
+      },
+      "gallery": [
+        {
+          "src": "photo-1613936360976-8f35cf0e5461",
+          "alt": "Rombongan pelari di jalan aspal",
+          "page": "https://unsplash.com/photos/people-running-on-gray-asphalt-road-during-daytime-QDv-uBc-poY"
+        },
+        {
+          "src": "photo-1759674915081-b38844dbb613",
+          "alt": "Pelari melintas di depan gedung kota",
+          "page": "https://unsplash.com/photos/runners-race-on-a-street-with-buildings-behind-u7-4f6NlGtw"
+        },
+        {
+          "src": "photo-1776935889501-68e5607fa42a",
+          "alt": "Pelari di lintasan pada malam hari",
+          "page": "https://unsplash.com/photos/man-running-on-a-track-at-night-6XWZ30w-p28"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "photoSearch": "bib",
+      "highlight": false,
+      "officialUrl": "https://tangerang10k.com/"
+    },
+    {
+      "communityId": null,
+      "organizer": "Harian Kompas × Bank bjb",
+      "kind": "Race 10K · The Ultimate 10K Series",
+      "seriesId": "ultimate-10k-series",
+      "timeLabel": "Waktu start mengikuti pengumuman panitia",
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke race ini.",
+      "access": [],
+      "id": "u10k-semarang",
+      "slug": "semarang-10k-2026",
+      "seriesOrder": 4,
+      "title": "Semarang 10K",
+      "startsAt": "2026-12-13T05:00:00+07:00",
+      "location": "Balai Kota Semarang",
+      "city": "Semarang",
+      "summary": "Race penutup The Ultimate 10K Series 2026. Panitia menargetkan sekitar 3.500 peserta.",
+      "description": [
+        "Semarang 10K menutup rangkaian The Ultimate 10K Series 2026 dengan rute di Kota Semarang.",
+        "Angka 3.500 peserta adalah target panitia yang disebut di liputan Kompas.com, bukan jumlah pendaftar."
+      ],
+      "registration": {
+        "mode": "info",
+        "label": "Race selesai",
+        "detail": "Race sudah berlangsung. Lihat galeri dan liputannya."
+      },
+      "status": "past",
+      "cover": {
+        "src": "photo-1777788613992-5f2655a97e72",
+        "alt": "Rombongan besar pelari di jalan kota",
+        "page": "https://unsplash.com/photos/a-large-group-of-runners-participating-in-a-marathon-race-fW-drUfhcwc"
+      },
+      "gallery": [
+        {
+          "src": "photo-1777788613992-5f2655a97e72",
+          "alt": "Rombongan besar pelari di jalan kota",
+          "page": "https://unsplash.com/photos/a-large-group-of-runners-participating-in-a-marathon-race-fW-drUfhcwc"
+        },
+        {
+          "src": "photo-1719299246423-8be7d5209bc5",
+          "alt": "Rombongan pelari di jalan kota",
+          "page": "https://unsplash.com/photos/a-large-group-of-people-running-down-a-street-Xm-_CivREDk"
+        },
+        {
+          "src": "photo-1739368732843-800f36a9b7d0",
+          "alt": "Rombongan pelari menyusuri tepi sungai kota saat matahari terbit",
+          "page": "https://unsplash.com/photos/a-group-of-people-running-down-a-street-next-to-a-river-k27fjLXCuuo"
+        },
+        {
+          "src": "photo-1758506971661-33fe941ca1e2",
+          "alt": "Pelari menyeberang di zebra cross",
+          "page": "https://unsplash.com/photos/man-running-across-a-crosswalk-with-motion-blur-R0D4R4TKwiw"
+        }
+      ],
+      "galleryIsIllustration": true,
+      "photoSearch": "bib",
+      "highlight": false,
+      "officialUrl": "https://semarang10k.com/"
+    },
+    {
+      "id": "borobudur-marathon-2027",
+      "slug": "borobudur-marathon-2027",
+      "communityId": null,
+      "organizer": "Harian Kompas",
+      "title": "Borobudur Marathon 2027",
+      "kind": "Marathon · 10K, 21K, 42K",
+      "startsAt": "2027-11-14T05:00:00+07:00",
+      "dateTba": true,
+      "timeLabel": "Tanggal belum diumumkan",
+      "location": "Kawasan Candi Borobudur",
+      "city": "Magelang",
+      "summary": "Edisi berikutnya race tahunan Harian Kompas di kawasan Candi Borobudur. Jadwal dan registrasi menunggu pengumuman resmi.",
+      "description": [
+        "Borobudur Marathon digelar Harian Kompas setiap tahun di kawasan Candi Borobudur, Magelang.",
+        "Tanggal, kategori, dan registrasi edisi 2027 belum diumumkan. Ikuti kanal resmi penyelenggara."
+      ],
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "registration": {
+        "mode": "external",
+        "label": "Info di situs resmi",
+        "detail": "Registrasi dikelola penyelenggara, belum dibuka.",
+        "externalUrl": "https://www.borobudurmarathon.com/"
+      },
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke Borobudur Marathon.",
+      "access": [],
+      "status": "soon",
+      "cover": {
+        "src": "photo-1780748528710-75dfc3e9c91f",
+        "alt": "Stupa Borobudur dengan pegunungan berkabut saat fajar",
+        "page": "https://unsplash.com/photos/ancient-stupas-at-borobudur-temple-with-misty-mountains-at-dawn-cUyNEN0nhzw"
+      },
+      "featured": false,
+      "highlight": false,
+      "officialUrl": "https://www.borobudurmarathon.com/"
+    },
+    {
+      "id": "borobudur-marathon-2026",
+      "slug": "borobudur-marathon-2026",
+      "communityId": null,
+      "organizer": "Harian Kompas",
+      "title": "Borobudur Marathon 2026",
+      "kind": "Marathon · 10K, 21K, 42K",
+      "startsAt": "2026-11-15T05:00:00+07:00",
+      "dateTba": false,
+      "timeLabel": "Minggu, 15 November 2026",
+      "location": "Kawasan Candi Borobudur",
+      "city": "Magelang",
+      "summary": "Race tahunan Harian Kompas bersama Bank Jateng di kawasan Candi Borobudur.",
+      "description": [
+        "Borobudur Marathon 2026 digelar Harian Kompas bersama Bank Jateng di kawasan Candi Borobudur, Magelang, pada 15 November 2026.",
+        "Kategori: Marathon, Half Marathon, dan 10K."
+      ],
+      "eligibility": [
+        "Mengikuti ketentuan resmi penyelenggara."
+      ],
+      "registration": {
+        "mode": "external",
+        "label": "Info di situs resmi",
+        "detail": "Registrasi dikelola penyelenggara, belum dibuka.",
+        "externalUrl": "https://www.borobudurmarathon.com/"
+      },
+      "memberAccess": "Membership komunitas di SIRKEL tidak memberi jaminan slot atau akses khusus ke Borobudur Marathon.",
+      "access": [],
+      "status": "past",
+      "cover": {
+        "src": "photo-1780748528710-75dfc3e9c91f",
+        "alt": "Stupa Borobudur dengan pegunungan berkabut saat fajar",
+        "page": "https://unsplash.com/photos/ancient-stupas-at-borobudur-temple-with-misty-mountains-at-dawn-cUyNEN0nhzw"
+      },
+      "featured": false,
+      "highlight": false,
+      "officialUrl": "https://www.borobudurmarathon.com/"
+    }
+  ]
+}

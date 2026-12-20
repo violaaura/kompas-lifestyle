@@ -1,0 +1,94 @@
+{
+  "community": {
+    "id": "brc",
+    "slug": "brc",
+    "name": "Blueprint Running Crew",
+    "shortName": "BRC",
+    "status": "active",
+    "interest": "sports",
+    "categoryLabel": "Lari & olahraga",
+    "tagline": "Different Pace. One Purpose.",
+    "summary": "Komunitas lari dari Harian Kompas. Monthly run yang dikurasi, satu rasa memiliki.",
+    "description": "Blueprint Running Crew by Harian Kompas menghubungkan lari dengan lifestyle, wellness, komunitas, kreativitas, budaya, dan kolaborasi. Lebih dari sekadar komunitas lari, ini sebuah gerakan.",
+    "teaser": "Blueprint Running Crew by Harian Kompas menghubungkan lari dengan lifestyle, wellness, komunitas, kreativitas,",
+    "byline": "by Harian Kompas",
+    "featured": true,
+    "isDemoContent": false,
+    "cover": {
+      "src": "photo-1552674605-db6ffd4facb5",
+      "alt": "Tiga pelari berlari bersama saat senja",
+      "page": "https://unsplash.com/photos/silhouette-of-three-women-running-on-grey-concrete-road-oGv9xIl7DkY"
+    },
+    "gallery": [
+      {
+        "src": "photo-1761064039797-837fc97e5c86",
+        "alt": "Pelari melintasi jalan kota",
+        "page": "https://unsplash.com/photos/runners-race-down-a-city-street-4w7ZrIh48mo"
+      },
+      {
+        "src": "photo-1739368732843-800f36a9b7d0",
+        "alt": "Kelompok lari di tepi sungai",
+        "page": "https://unsplash.com/photos/a-group-of-people-running-down-a-street-next-to-a-river-k27fjLXCuuo"
+      },
+      {
+        "src": "photo-1593431763017-c689a61b729a",
+        "alt": "Peregangan kaki di atas matras",
+        "page": "https://unsplash.com/photos/woman-stretching-leg-on-workout-mat-CBHwsbwpTKA"
+      },
+      {
+        "src": "photo-1634921363975-46fa99024422",
+        "alt": "Sekelompok orang berlari di jalan berbata",
+        "page": "https://unsplash.com/photos/a-group-of-people-running-down-a-brick-road-Z7e_2bGnVn4"
+      }
+    ],
+    "sections": [
+      "overview",
+      "activities",
+      "membership",
+      "about"
+    ],
+    "theme": "brc",
+    "social": {
+      "instagram": "@blueprintruncrew",
+      "hashtag": "#RunWithMeaning"
+    },
+    "officialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/blueprintruncrew/",
+        "icon": "lucide:instagram"
+      }
+    ]
+  },
+  "media": {
+    "video": "https://campaign.kompas.id/wp-content/uploads/2026/09/Highlight-BRC-Volume-7.mp4",
+    "running": {
+      "src": "https://campaign.kompas.id/wp-content/uploads/2026/09/brc-running.webp",
+      "alt": "Pelari Blueprint Running Crew saat BRC Monthly Run",
+      "page": "https://campaign.kompas.id/brc-member-hub/"
+    },
+    "members": {
+      "src": "https://campaign.kompas.id/wp-content/uploads/2026/09/brc-members.webp",
+      "alt": "Member Blueprint Running Crew berkumpul setelah lari",
+      "page": "https://campaign.kompas.id/brc-member-hub/"
+    },
+    "stats": [
+      {
+        "value": "7",
+        "label": "Monthly Run"
+      },
+      {
+        "value": "7.100+",
+        "label": "pendaftar"
+      },
+      {
+        "value": "1.360+",
+        "label": "pelari"
+      },
+      {
+        "value": "7",
+        "label": "venue partner"
+      }
+    ]
+  }
+}
