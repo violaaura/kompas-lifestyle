@@ -95,6 +95,15 @@
                 <dd :class="ui.muted">{{ event.city }}</dd>
               </div>
             </div>
+            <!-- Jumlah peserta (field `stats` di events.json), mis. "700+ pendaftar · 160 pelari" -->
+            <div v-if="participants" class="flex gap-3">
+              <Icon name="lucide:users" class="mt-0.5 h-5 w-5 shrink-0" :class="[ui.accentText]" />
+              <div>
+                <dt class="sr-only">Peserta</dt>
+                <dd class="font-bold">{{ participants }}</dd>
+                <dd :class="ui.muted">{{ event.status === 'past' ? 'Jumlah peserta' : 'Perkiraan peserta' }}</dd>
+              </div>
+            </div>
           </dl>
           <div v-if="event.access.length" class="mt-4 flex flex-wrap gap-1.5">
             <BaseTag v-for="a in event.access" :key="a" tone="neutral">{{ accessText[a] }}</BaseTag>
@@ -196,6 +205,7 @@ const event = props.event
 const program = event.programId ? programById(event.programId) : null
 // Event MVP membawa galeri foto kegiatan (bentuk data MvpEvent)
 // Galeri hanya untuk event yang sudah berlangsung; tanpa foto event, pakai foto komunitas penyelenggara
+const participants = (event as EventItem & { stats?: string }).stats ?? null
 const gallery = computed<Photo[]>(() => {
   if (isUpcoming(event))
     return []

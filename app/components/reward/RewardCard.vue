@@ -12,7 +12,6 @@
       >
         <Icon :name="unlocked ? kindIcon : 'lucide:lock'" class="h-5 w-5" />
       </span>
-      <BaseTag :tone="reward.confirmed ? 'brand' : 'muted'">{{ reward.confirmed ? 'Dari BRC Passport' : 'Konsep prototipe' }}</BaseTag>
     </div>
     <p class="mt-1 font-grotesk text-xl font-semibold tracking-[-0.02em]">{{ reward.title }}</p>
     <p class="mt-1.5 text-sm text-kl-ink/70">{{ reward.body }}</p>

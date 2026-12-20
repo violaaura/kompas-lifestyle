@@ -4,13 +4,13 @@
     <span class="grid h-14 w-14 place-items-center rounded-full rounded-2xl border border-kl-ink/10 bg-kl-tint">
       <Icon name="lucide:check" class="h-7 w-7" />
     </span>
-    <p class="mt-5" :class="[ui.h2]">Terima kasih, {{ form.contact.split(' ')[0] }}!</p>
+    <p class="mt-5" :class="[ui.h2]">Terima kasih{{ firstName ? `, ${firstName}` : '' }}!</p>
     <p class="mt-3 max-w-xl" :class="[ui.body]">
-      Inquiry dari <strong>{{ form.company }}</strong> sudah kami terima. Tim {{ form.origin === 'internal' ? `SIRKEL akan berkoordinasi dengan unit bisnis${you.suffix}` : `partnership akan menghubungi${you.suffix}` }} melalui {{ form.email }}.
+      Inquiry<template v-if="answers.company"> dari <strong>{{ answers.company }}</strong></template> sudah kami terima. Tim {{ origin === 'internal' ? `SIRKEL akan berkoordinasi dengan unit bisnis${you.suffix}` : `partnership akan menghubungi${you.suffix}` }} <template v-if="answers.email">melalui {{ answers.email }}</template>.
     </p>
     <dl class="mt-6 grid gap-4 p-5 text-sm sm:grid-cols-2 border border-kl-ink/30">
       <div><dt :class="ui.muted">Nomor referensi</dt><dd class="font-bold">{{ refNo }}</dd></div>
-      <div><dt :class="ui.muted">Jalur</dt><dd class="font-bold">{{ form.origin === 'internal' ? 'Unit bisnis internal Kompas' : 'Partner eksternal' }}</dd></div>
+      <div><dt :class="ui.muted">Jalur</dt><dd class="font-bold">{{ content.origins.find(o => o.id === origin)?.title }}</dd></div>
     </dl>
     <div class="mt-6 flex flex-wrap gap-3">
       <BaseAction variant="secondary" @click="reset">Kirim inquiry lain</BaseAction>
@@ -18,118 +18,110 @@
     </div>
   </div>
 
-  <!-- Form -->
+  <!-- Form: pertanyaan dari sirkel/partnership.json -->
   <form v-else class="w-full max-w-[480px]" novalidate aria-labelledby="inquiry-title" @submit.prevent="submit">
     <!-- Judul form 28px; tabindex -1 supaya bisa menerima fokus dari tombol melayang (HP) -->
-    <h2 id="inquiry-title" tabindex="-1" class="mb-6 font-grotesk text-[28px] font-extrabold leading-[1.05] tracking-[-0.04em] text-kl-ink focus:outline-none">Kirim inquiry</h2>
+    <h2 id="inquiry-title" tabindex="-1" class="mb-6 font-grotesk text-[28px] font-extrabold leading-[1.05] tracking-[-0.04em] text-kl-ink focus:outline-none">{{ content.title }}</h2>
     <fieldset>
-      <legend :class="ui.label">{{ you.Subject }} mewakili</legend>
+      <legend :class="ui.label">{{ content.originLabel }}</legend>
       <div class="grid gap-3 sm:grid-cols-2">
         <label
-          v-for="o in origins"
+          v-for="o in content.origins"
           :key="o.id"
           class="flex cursor-pointer items-start gap-3 p-4 transition-colors rounded-2xl border" :class="[
-            form.origin === o.id ? 'border-ls-cobalt bg-ls-cobalt/[0.06]' : 'border-kl-ink/15 hover:border-ls-cobalt/50',
+            origin === o.id ? 'border-ls-cobalt bg-ls-cobalt/[0.06]' : 'border-kl-ink/15 hover:border-ls-cobalt/50',
           ]"
         >
-          <input v-model="form.origin" type="radio" name="origin" :value="o.id" class="mt-1 accent-ls-cobalt">
+          <input v-model="origin" type="radio" name="origin" :value="o.id" class="mt-1 accent-ls-cobalt">
           <span><span class="block font-bold">{{ o.title }}</span><span class="block" :class="[ui.muted]">{{ o.body }}</span></span>
         </label>
       </div>
     </fieldset>
 
     <div class="mt-6 grid gap-5">
-      <div v-for="f in textFields" :key="f.key">
-        <label :for="`pf-${f.key}`" :class="ui.label">{{ f.label }}</label>
-        <input
-          :id="`pf-${f.key}`"
-          v-model="form[f.key]"
-          :type="f.type"
-          :autocomplete="f.autocomplete"
-          :placeholder="f.placeholder"
-          :class="[ui.input, errors[f.key] ? '!border-red-40 focus:!ring-red-40' : '']"
-          :aria-invalid="!!errors[f.key]"
-          :aria-describedby="errors[f.key] ? `pf-${f.key}-err` : undefined"
-        >
-        <p v-if="errors[f.key]" :id="`pf-${f.key}-err`" class="mt-1 text-xs text-red-40">{{ errors[f.key] }}</p>
-      </div>
-      <!-- Pesan bebas: kotak tinggi (±6 baris) -->
-      <div>
-        <label for="pf-message" :class="ui.label">Tulis pesan</label>
+      <div v-for="q in content.questions" :key="q.key">
+        <label :for="`pf-${q.key}`" :class="ui.label">{{ q.label }}</label>
+        <!-- Pesan bebas: kotak tinggi (±6 baris) -->
         <textarea
-          id="pf-message"
-          v-model="form.message"
+          v-if="q.type === 'textarea'"
+          :id="`pf-${q.key}`"
+          v-model="answers[q.key]"
           rows="6"
           class="resize-none"
-          :class="[ui.input, errors.message ? '!border-red-40 focus:!ring-red-40' : '']"
-          placeholder="Ceritakan rencana kolaborasi Anda, misalnya tujuan, waktu, dan perkiraan skala acara."
-          :aria-invalid="!!errors.message"
-          :aria-describedby="errors.message ? 'pf-message-err' : undefined"
+          :class="[ui.input, errors[q.key] ? '!border-red-40 focus:!ring-red-40' : '']"
+          :placeholder="q.placeholder"
+          :aria-invalid="!!errors[q.key]"
+          :aria-describedby="errors[q.key] ? `pf-${q.key}-err` : undefined"
         />
-        <p v-if="errors.message" id="pf-message-err" class="mt-1 text-xs text-red-40">{{ errors.message }}</p>
+        <input
+          v-else
+          :id="`pf-${q.key}`"
+          v-model="answers[q.key]"
+          :type="q.type"
+          :autocomplete="q.autocomplete"
+          :placeholder="q.placeholder"
+          :class="[ui.input, errors[q.key] ? '!border-red-40 focus:!ring-red-40' : '']"
+          :aria-invalid="!!errors[q.key]"
+          :aria-describedby="errors[q.key] ? `pf-${q.key}-err` : undefined"
+        >
+        <p v-if="errors[q.key]" :id="`pf-${q.key}-err`" class="mt-1 text-xs text-red-40">{{ errors[q.key] }}</p>
       </div>
     </div>
 
     <label class="mt-6 flex items-start gap-3 text-sm">
-      <input v-model="form.consent" type="checkbox" class="mt-0.5 h-4 w-4 shrink-0 accent-kl-cobalt">
-      <span>Saya setuju data ini dipakai tim SIRKEL untuk menindaklanjuti inquiry.</span>
+      <input v-model="consent" type="checkbox" class="mt-0.5 h-4 w-4 shrink-0 accent-kl-cobalt">
+      <span>{{ content.consent }}</span>
     </label>
     <p v-if="errors.consent" class="mt-1 text-xs text-red-40">{{ errors.consent }}</p>
 
     <!-- CTA nonaktif sampai semua kolom wajib terisi -->
     <div class="mt-8 flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-end">
-      <BaseAction submit size="lg" icon="lucide:send" :disabled="!isComplete">Kirim inquiry</BaseAction>
+      <BaseAction submit size="lg" icon="lucide:send" :disabled="!isComplete">{{ content.submitLabel }}</BaseAction>
     </div>
     <p v-if="hasErrors" class="mt-3 text-sm font-bold text-red-40" role="alert">Masih ada kolom yang perlu dicek.</p>
   </form>
 </template>
 
 <script setup lang="ts">
-// Sapaan formal "Anda" untuk partner
-const you = { suffix: ' Anda', Subject: 'Anda' }
-interface InquiryForm {
-  origin: 'internal' | 'external'
-  company: string
-  contact: string
-  email: string
-  phone: string
-  message: string
-  consent: boolean
-}
-type TextKey = 'company' | 'contact' | 'email' | 'phone'
+import type { PartnershipFormContent, PartnershipOrigin } from '~/types/sirkel'
 
+interface Props {
+  /** Isi form dari sirkel/partnership.json */
+  content: PartnershipFormContent
+}
+const props = defineProps<Props>()
+
+// Sapaan formal "Anda" untuk partner
+const you = { suffix: ' Anda' }
 const { ui, to } = useConcept()
 const { show } = useToast()
 
-const origins = [
-  { id: 'external', title: 'Partner eksternal', body: 'Brand, agensi, event organizer, atau perusahaan lain.' },
-  { id: 'internal', title: 'Unit bisnis Kompas', body: 'Tim internal di lingkungan Kompas Gramedia yang ingin kolaborasi.' },
-] as const
-
-const textFields: { key: TextKey, label: string, type: string, placeholder: string, autocomplete: string, required: boolean }[] = [
-  { key: 'company', label: 'Perusahaan / Organisasi', type: 'text', placeholder: 'Nama perusahaan atau unit', autocomplete: 'organization', required: true },
-  { key: 'contact', label: 'Nama kontak', type: 'text', placeholder: 'Nama lengkap', autocomplete: 'name', required: true },
-  { key: 'email', label: 'Email', type: 'email', placeholder: 'nama@perusahaan.com', autocomplete: 'email', required: true },
-  { key: 'phone', label: 'Telepon', type: 'tel', placeholder: '08xx xxxx xxxx', autocomplete: 'tel', required: true },
-]
-
-const blank = (): InquiryForm => ({ origin: 'external', company: '', contact: '', email: '', phone: '', message: '', consent: false })
-const form = reactive<InquiryForm>(blank())
+const blankAnswers = () => Object.fromEntries(props.content.questions.map(q => [q.key, ''])) as Record<string, string>
+const origin = ref<PartnershipOrigin>(props.content.origins[0]?.id ?? 'external')
+const answers = reactive<Record<string, string>>(blankAnswers())
+const consent = ref(false)
 const errors = reactive<Record<string, string>>({})
 const submitted = ref(false)
 const refNo = ref('')
+const firstName = computed(() => (answers.contact ?? '').trim().split(' ')[0] ?? '')
 
 const hasErrors = computed(() => Object.values(errors).some(Boolean))
+const filled = (key: string) => (answers[key] ?? '').trim() !== ''
 // Tombol kirim aktif setelah semua kolom wajib terisi dan persetujuan dicentang
-const isComplete = computed(() => textFields.every(f => form[f.key].trim() !== '') && form.message.trim() !== '' && form.consent)
+const isComplete = computed(() => props.content.questions.every(q => !q.required || filled(q.key)) && consent.value)
+
+const FORMAT: Partial<Record<PartnershipFormContent['questions'][number]['type'], RegExp>> = {
+  email: /^[^\s@]+@[^\s@][^\s.@]*\.[^\s@]+$/,
+  tel: /^\+?\d[\d\s-]{7,15}$/,
+}
 
 function validate() {
-  errors.company = form.company.trim() ? '' : 'Isi nama perusahaan atau organisasi.'
-  errors.contact = form.contact.trim() ? '' : 'Isi nama kontak.'
-  errors.email = /^[^\s@]+@[^\s@][^\s.@]*\.[^\s@]+$/.test(form.email.trim()) ? '' : 'Format email belum benar.'
-  errors.phone = /^\+?\d[\d\s-]{7,15}$/.test(form.phone.trim()) ? '' : 'Isi nomor telepon yang valid (8–16 digit).'
-  errors.message = form.message.trim() ? '' : 'Tulis pesan singkat tentang rencana kolaborasi Anda.'
-  errors.consent = form.consent ? '' : 'Persetujuan diperlukan.'
+  for (const q of props.content.questions) {
+    const v = (answers[q.key] ?? '').trim()
+    const badFormat = v !== '' && FORMAT[q.type] && !FORMAT[q.type]!.test(v)
+    errors[q.key] = (q.required && !v) || badFormat ? q.error : ''
+  }
+  errors.consent = consent.value ? '' : 'Persetujuan diperlukan.'
   return !hasErrors.value
 }
 
@@ -140,16 +132,18 @@ function submit() {
   }
   refNo.value = `SRK-${String(Date.now()).slice(-5)}`
   submitted.value = true
-  show('Inquiry partnership terkirim (simulasi)')
+  show('Inquiry partnership terkirim')
 }
 
 function reset() {
-  Object.assign(form, blank())
+  Object.assign(answers, blankAnswers())
+  consent.value = false
+  origin.value = props.content.origins[0]?.id ?? 'external'
   Object.keys(errors).forEach(k => (errors[k] = ''))
   submitted.value = false
 }
 
 defineExpose({
-  setOrigin: (o: InquiryForm['origin']) => { form.origin = o },
+  setOrigin: (o: PartnershipOrigin) => { origin.value = o },
 })
 </script>

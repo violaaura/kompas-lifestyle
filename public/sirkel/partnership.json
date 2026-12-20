@@ -1,0 +1,135 @@
+{
+  "intro": {
+    "title": "Berkolaborasi dengan",
+    "lede": "Ceritakan rencana Anda. Tim kami akan menghubungi Anda.",
+    "partnersLabel": "Pernah bekerja sama"
+  },
+  "partners": [
+    {
+      "name": "Ganesha Operation",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ganesha_Operation_Logo.png"
+    },
+    {
+      "name": "Hotel Santika",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/f/f1/Santika_Indonesia_logo.jpg"
+    },
+    {
+      "name": "McDonald's",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/McDonald%27s_Golden_Arches.svg"
+    },
+    {
+      "name": "Blibli",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Blibli_%282023%29.svg"
+    },
+    {
+      "name": "Kompas.id",
+      "logo": "https://cdn-www.kompas.id/assets/kompas-logo-masthead.svg"
+    },
+    {
+      "name": "Gramedia Digital",
+      "logo": "https://static-ebooks.gramedia.net/static/media/logo.5bb4f1f8ffba816ee279.png"
+    },
+    {
+      "name": "Vorme Pilates",
+      "logo": "https://vorme.id/images/assets/vorme-logo-rose-new.png"
+    },
+    {
+      "name": "Boulder Planet",
+      "logo": "https://static.wixstatic.com/media/7c9bb7_64c5ec2923a3495e8e33c593acc95f80~mv2.png",
+      "darken": true
+    },
+    {
+      "name": "Rockstar Academy",
+      "logo": "https://rockstaracademy.com/lib/images/logo-rockstar-gym.png"
+    },
+    {
+      "name": "Pinhome",
+      "logo": "https://assets.pinhome.id/static/logo.png"
+    },
+    {
+      "name": "Topgolf Jakarta",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Topgolf_logo.svg"
+    },
+    {
+      "name": "Healthy Go",
+      "logo": "https://healthygo.id/build/assets/hg-green-BA40sTH3.avif",
+      "enlarge": true
+    },
+    {
+      "name": "Dentalkoe",
+      "logo": "https://dentalkoe.com/wp-content/uploads/2024/03/DentalKOE-6.png"
+    },
+    {
+      "name": "Yellow Fit Kitchen",
+      "logo": "https://yellowfitkitchen.com/_next/static/media/yellowfitkitchen-logo-dark.8f178de5.png"
+    },
+    {
+      "name": "Bumame",
+      "logo": "https://bumame.com/assets/logo-blue.svg"
+    }
+  ],
+  "form": {
+    "title": "Kirim inquiry",
+    "originLabel": "Anda mewakili",
+    "origins": [
+      {
+        "id": "external",
+        "title": "Partner eksternal",
+        "body": "Brand, agensi, event organizer, atau perusahaan lain."
+      },
+      {
+        "id": "internal",
+        "title": "Unit bisnis Kompas",
+        "body": "Tim internal di lingkungan Kompas Gramedia yang ingin kolaborasi."
+      }
+    ],
+    "questions": [
+      {
+        "key": "company",
+        "label": "Perusahaan / Organisasi",
+        "type": "text",
+        "placeholder": "Nama perusahaan atau unit",
+        "autocomplete": "organization",
+        "required": true,
+        "error": "Isi nama perusahaan atau organisasi."
+      },
+      {
+        "key": "contact",
+        "label": "Nama kontak",
+        "type": "text",
+        "placeholder": "Nama lengkap",
+        "autocomplete": "name",
+        "required": true,
+        "error": "Isi nama kontak."
+      },
+      {
+        "key": "email",
+        "label": "Email",
+        "type": "email",
+        "placeholder": "nama@perusahaan.com",
+        "autocomplete": "email",
+        "required": true,
+        "error": "Format email belum benar."
+      },
+      {
+        "key": "phone",
+        "label": "Telepon",
+        "type": "tel",
+        "placeholder": "08xx xxxx xxxx",
+        "autocomplete": "tel",
+        "required": true,
+        "error": "Isi nomor telepon yang valid (8–16 digit)."
+      },
+      {
+        "key": "message",
+        "label": "Tulis pesan",
+        "type": "textarea",
+        "placeholder": "Ceritakan rencana kolaborasi Anda, misalnya tujuan, waktu, dan perkiraan skala acara.",
+        "required": true,
+        "error": "Tulis pesan singkat tentang rencana kolaborasi Anda."
+      }
+    ],
+    "consent": "Saya setuju data ini dipakai tim SIRKEL untuk menindaklanjuti inquiry.",
+    "submitLabel": "Kirim inquiry"
+  }
+}

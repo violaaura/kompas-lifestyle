@@ -38,13 +38,12 @@ export function useCatalog() {
     return c?.status === 'active' ? `/communities/${c.slug}/events/${e.slug}` : `/events/${e.slug}`
   }
 
-  // Untuk saat ini semua event mengarah ke tautan eksternal (dibuka di tab baru):
-  // situs resmi race → tautan registrasi eksternal → kanal resmi komunitas penyelenggara.
-  // Event tanpa tautan sama sekali tetap ke halaman detail internal.
+  // Event yang punya tautan sendiri (race Kompas: situs resmi → tautan registrasi) dibuka di tab baru.
+  // Event tanpa tautan sendiri (mis. BRC Monthly Run) ke halaman detail internal:
+  // tanggal, venue, jumlah peserta, dan galeri foto event itu.
   const eventUrl = (e: EventItem): string | null =>
     ('officialUrl' in e && typeof e.officialUrl === 'string' ? e.officialUrl : null)
     ?? e.registration.externalUrl
-    ?? communityById(e.communityId)?.officialLinks?.[0]?.url
     ?? null
   const eventHref = (e: EventItem) => eventUrl(e) ?? eventPath(e)
   const eventTarget = (e: EventItem) => (eventUrl(e) ? '_blank' : undefined)

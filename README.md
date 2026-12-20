@@ -23,6 +23,7 @@ Semua konten dibaca dari file JSON saat aplikasi dibuka (`app/plugins/sirkel.ts`
 
 ```
 public/sirkel/
+  partnership.json                teks pembuka, logo partner, dan pertanyaan form inquiry
   homepage.json                   hero beranda + event Kompas (The Ultimate 10K Series, Borobudur Marathon)
   community/brc/
     homepage.json                 profil BRC + video/foto hero
@@ -35,7 +36,7 @@ public/sirkel/
 Untuk memindahkan JSON ke server/CDN lain, isi env `SIRKEL_BASE_URL` (mis. `https://cdn.example.com/sirkel`). Kosong = `/sirkel` di situs ini.
 Komunitas baru: tambah folder `community/<slug>/` dengan empat file yang sama, lalu daftarkan slug-nya di `JSON_COMMUNITIES` (`app/stores/useSirkelStore.ts`).
 
-Event saat ini mengarah ke tautan eksternal (situs resmi race / kanal resmi komunitas), lihat `eventUrl` di `app/composables/useCatalog.ts`.
+Race Kompas mengarah ke situs resminya (tab baru); event komunitas tanpa tautan sendiri (BRC Monthly Run) membuka halaman detail internal. Lihat `eventUrl` di `app/composables/useCatalog.ts`.
 
 ## Struktur singkat
 
@@ -44,7 +45,7 @@ Event saat ini mengarah ke tautan eksternal (situs resmi race / kanal resmi komu
 | `app/pages/` | Halaman: beranda, `communities/[slug]` (hub komunitas), `events`, `merch`, `partnership`, `login`, `account` |
 | `app/components/` | Komponen per fitur (`base/` = atom) |
 | `app/composables/useCatalog.ts` | Satu pintu akses data (JSON) — ganti dengan API nanti |
-| `app/data/` | Data statis non-JSON: merchandise Gerai Kompas, logo partner, kategori minat, akun contoh untuk status Member |
+| `app/data/` | Data statis non-JSON: merchandise Gerai Kompas, kategori minat, akun contoh untuk status Member |
 | `app/stores/` | `useSirkelStore` (konten JSON), `useAuthStore` (sesi di localStorage, belum ada identity provider) |
 | `app/utils/conceptUi.ts` | Kumpulan kelas Tailwind per peran (judul, kartu, chip, input) |
 

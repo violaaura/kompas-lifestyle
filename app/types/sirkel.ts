@@ -4,6 +4,7 @@
  *
  *   sirkel/
  *     homepage.json                    → SirkelHomepage
+ *     partnership.json                 → SirkelPartnership
  *     community/brc/
  *       homepage.json                  → CommunityHomepage
  *       events.json                    → CommunityEvents
@@ -14,6 +15,48 @@
 import type { Benefit, Community, EventItem, MemberBenefit, Photo, Program, Reward } from '~/types/lifestyle'
 import type { MvpCommunityGuide } from '~/types/mvp'
 import type { CommunityFaq } from '~/composables/useCommunityFaq'
+
+/** sirkel/partnership.json — halaman Partnership: teks pembuka, logo partner, dan pertanyaan form inquiry */
+export interface SirkelPartnership {
+  intro: { title: string, lede: string, partnersLabel: string }
+  partners: PartnerLogo[]
+  form: PartnershipFormContent
+}
+
+export interface PartnerLogo {
+  name: string
+  /** URL logo (situs resmi / Wikimedia) */
+  logo: string
+  context?: string
+  /** Logo hanya tersedia versi terang: digelapkan supaya terbaca di kotak terang */
+  darken?: boolean
+  /** Berkas logo punya ruang kosong lebar: diperbesar supaya setara logo lain */
+  enlarge?: boolean
+}
+
+export type PartnershipOrigin = 'external' | 'internal'
+
+export interface PartnershipQuestion {
+  /** Nama field yang dikirim */
+  key: string
+  label: string
+  /** textarea = pesan panjang; email & tel divalidasi formatnya */
+  type: 'text' | 'email' | 'tel' | 'textarea'
+  placeholder?: string
+  autocomplete?: string
+  required: boolean
+  /** Pesan bila kosong / formatnya salah */
+  error: string
+}
+
+export interface PartnershipFormContent {
+  title: string
+  originLabel: string
+  origins: { id: PartnershipOrigin, title: string, body: string }[]
+  questions: PartnershipQuestion[]
+  consent: string
+  submitLabel: string
+}
 
 /** sirkel/homepage.json — beranda */
 export interface SirkelHomepage {
