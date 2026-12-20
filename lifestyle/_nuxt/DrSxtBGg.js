@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{B as e,P as t,Q as n,_ as r,d as i,i as a,wt as o,y as s}from"#entry";import{n as c}from"./DuGTY8DL.js";import{t as l}from"./YfSrE1yT.js";var u=e({__name:`[event]`,setup(e){let u=r(),{community:d}=c(),{eventBySlug:f}=a(),p=f(String(u.params.event));if(!p||p.communityId!==d.id)throw s({statusCode:404,statusMessage:`Event tidak ditemukan`,fatal:!0});let m=p;return i({title:m.title}),(e,r)=>(n(),t(l,{event:o(m),"in-hub":``},null,8,[`event`]))}});export{u as default};
