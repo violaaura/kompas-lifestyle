@@ -193,11 +193,8 @@ const participants = (event as EventItem & { stats?: string }).stats ?? null
 const gallery = computed<Photo[]>(() => {
   if (isUpcoming(event))
     return []
-  const own = (event as EventItem & { gallery?: Photo[] }).gallery ?? []
-  if (own.length)
-    return own
-  const c = communityById(event.communityId)
-  return c ? [c.cover, ...c.gallery].filter((p, i, all) => all.findIndex(x => x.src === p.src) === i) : []
+  // Hanya foto milik event ini; belum ada foto = galeri disembunyikan
+  return (event as EventItem & { gallery?: Photo[] }).gallery ?? []
 })
 // Popup galeri layar penuh
 const lightboxOpen = ref(false)

@@ -1,4 +1,4 @@
-import type { CommunityContent, CommunityEvents, CommunityGuidebook, CommunityHomepage, CommunityMembershipContent, SirkelHomepage, SirkelPartnership } from '~/types/sirkel'
+import type { CommunityContent, CommunityEvents, CommunityGuidebook, CommunityHomepage, CommunityMembershipContent, SirkelEventPage, SirkelHomepage, SirkelPartnership } from '~/types/sirkel'
 
 /** Komunitas yang kontennya dibaca dari JSON (folder sirkel/community/<slug>/) */
 const JSON_COMMUNITIES = ['brc'] as const
@@ -11,6 +11,7 @@ const JSON_COMMUNITIES = ['brc'] as const
 export const useSirkelStore = defineStore('sirkel', () => {
   const homepage = ref<SirkelHomepage | null>(null)
   const partnership = ref<SirkelPartnership | null>(null)
+  const eventPage = ref<SirkelEventPage | null>(null)
   const communities = ref<Record<string, CommunityContent>>({})
   const status = ref<'idle' | 'pending' | 'success' | 'error'>('idle')
 
@@ -27,9 +28,10 @@ export const useSirkelStore = defineStore('sirkel', () => {
     }
     status.value = 'pending'
     try {
-      const [home, partner, ...entries] = await Promise.all([
-        get<SirkelHomepage>('homepage.json', ['hero', 'events']),
+      const [home, partner, evPage, ...entries] = await Promise.all([
+        get<SirkelHomepage>('homepage.json', ['hero', 'communities', 'events']),
         get<SirkelPartnership>('partnership.json', ['intro', 'partners', 'form']),
+        get<SirkelEventPage>('eventpage.json', ['hero', 'list']),
         ...JSON_COMMUNITIES.map(async (slug) => {
           const [hp, ev, mb, gb] = await Promise.all([
             get<CommunityHomepage>(`community/${slug}/homepage.json`, ['community', 'media']),
@@ -42,6 +44,7 @@ export const useSirkelStore = defineStore('sirkel', () => {
       ])
       homepage.value = home
       partnership.value = partner
+      eventPage.value = evPage
       communities.value = Object.fromEntries(entries)
       status.value = 'success'
     }
@@ -63,5 +66,5 @@ export const useSirkelStore = defineStore('sirkel', () => {
     return { ...c.homepage.community, values: c.guidebook.values, guidelines: c.guidebook.guidelines, join, progression, subscription }
   }
 
-  return { homepage, partnership, communities, status, load, community, communityProfile }
+  return { homepage, partnership, eventPage, communities, status, load, community, communityProfile }
 })

@@ -26,7 +26,7 @@
     </NuxtLink>
     <!-- CTA Figma "Selengkapnya": garis cobalt 1px, tinggi 48px. HP: selebar kartu (mengikuti padding kartu) -->
     <NuxtLink :to="to(`/communities/${community.slug}`)" class="group/cta inline-flex h-12 shrink-0 items-center justify-center gap-2 self-stretch rounded-full border border-ls-cobalt px-7 font-grotesk text-base font-semibold text-ls-cobalt transition-colors hover:bg-ls-cobalt/5 sm:self-auto" :aria-label="`Selengkapnya tentang ${community.name}`">
-      Selengkapnya <Icon name="lucide:arrow-right" class="h-4 w-4 transition-transform duration-300 group-hover/cta:translate-x-1" />
+      {{ ctaLabel || 'Selengkapnya' }} <Icon name="lucide:arrow-right" class="h-4 w-4 transition-transform duration-300 group-hover/cta:translate-x-1" />
     </NuxtLink>
   </div>
 
@@ -76,6 +76,9 @@ import type { Community } from '~/types/lifestyle'
 interface Props {
   community: Community
   layout?: 'card' | 'row' | 'spotlight'
+  /** Ringkasan pengganti (dari homepage.json) */
+  description?: string
+  ctaLabel?: string
 }
 const props = withDefaults(defineProps<Props>(), { layout: 'card' })
 const emit = defineEmits<{ join: [id: string] }>()
@@ -90,9 +93,9 @@ const membership = computed(() => auth.membershipFor(props.community.id))
 const nextEvent = computed(() => upcomingEvents.find(e => e.communityId === props.community.id) ?? null)
 const programs = computed(() => allPrograms.filter(p => p.communityId === props.community.id && p.popular).slice(0, 3))
 // Sorotan: teaser bila ada, selain itu kalimat pertama deskripsi
-const lead = computed(() => props.community.teaser || (props.community.description || props.community.summary).split(/(?<=\.)\s+/)[0])
+const lead = computed(() => props.description || props.community.teaser || (props.community.description || props.community.summary).split(/(?<=\.)\s+/)[0])
 
 function notify() {
-  show(`Oke! Kami kabari saat ${props.community.name} dibuka (simulasi).`, 'info')
+  show(`Oke! Kami kabari saat ${props.community.name} dibuka.`, 'info')
 }
 </script>

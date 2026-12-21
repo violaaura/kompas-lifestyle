@@ -105,17 +105,17 @@
 
       <!-- Komunitas (kiri, 8 kolom) + kolaborasi (kanan): setelah Event & Merchandise -->
       <!-- Desktop: jarak dari Merchandise ke judul Komunitas 60px → 90px (+50%); kartu kolaborasi ikut turun agar tetap sejajar -->
-      <section class="flex min-w-0 flex-col lg:col-span-8 lg:self-stretch" :class="[panel, singleCommunity ? 'lg:mt-[30px] lg:py-0' : '']">
-        <BaseSectionHead compact title="Komunitas" :link-to="to(communitiesPath)" link-label="Lihat komunitas" />
+      <section v-if="communitySection" class="flex min-w-0 flex-col lg:col-span-8 lg:self-stretch" :class="[panel, singleCommunity ? 'lg:mt-[30px] lg:py-0' : '']">
+        <BaseSectionHead compact :title="communitySection.title" :link-to="to(communitiesPath)" :link-label="communitySection.linkLabel" />
         <!-- Satu komunitas (MVP): foto di atas mengisi sisa panel agar sejajar kolom kanan, lalu logo + nama + ringkasan -->
         <template v-if="singleCommunity">
-          <NuxtLink :to="to(`/communities/${singleCommunity.slug}`)" class="group relative block min-h-[160px] flex-1 overflow-hidden rounded-3xl" aria-hidden="true" tabindex="-1">
-            <BasePhoto v-if="brcMedia" :photo="brcMedia.running" :width="760" :height="440" img-class="absolute inset-0 grayscale transition duration-700 group-hover:scale-105 group-hover:grayscale-0" />
+          <NuxtLink :to="to(`/communities/${singleCommunity.community.slug}`)" class="group relative block min-h-[160px] flex-1 overflow-hidden rounded-3xl" aria-hidden="true" tabindex="-1">
+            <BasePhoto :photo="singleCommunity.image" :width="760" :height="440" img-class="absolute inset-0 grayscale transition duration-700 group-hover:scale-105 group-hover:grayscale-0" />
           </NuxtLink>
-          <CommunityCard :community="singleCommunity" layout="spotlight" class="mt-6" />
+          <CommunityCard :community="singleCommunity.community" :description="singleCommunity.description" :cta-label="singleCommunity.ctaLabel" layout="spotlight" class="mt-6" />
         </template>
         <div v-else>
-          <CommunityCard v-for="c in shownCommunities.slice(0, 4)" :key="c.id" :community="c" layout="row" @join="joinId = $event" />
+          <CommunityCard v-for="c in shownCommunities.slice(0, 4)" :key="c.community.id" :community="c.community" :description="c.description" layout="row" @join="joinId = $event" />
           <p v-if="!shownCommunities.length" class="py-3" :class="[ui.muted]">Komunitas baru akan terus bertambah.</p>
           <NuxtLink v-if="shownCommunities.length > 4" :to="to(communitiesPath)" class="mt-3 inline-flex items-center gap-1 text-sm" :class="[ui.link]">{{ shownCommunities.length - 4 }} komunitas lainnya <Icon name="lucide:arrow-right" class="h-4 w-4" /></NuxtLink>
         </div>
@@ -156,23 +156,29 @@
 
 <script setup lang="ts">
 import { photos } from '~/data/photos'
-import { merchItems } from '~/data/merch'
+import { eventMerch, merchItems as gerai } from '~/data/merch'
 
 const { ui, to } = useConcept()
 // Konten beranda (homepage.json) & media BRC (community/brc/homepage.json)
 const sirkel = useSirkelStore()
 const hero = computed(() => sirkel.homepage?.hero)
-const brcMedia = computed(() => sirkel.community('brc')?.homepage.media)
-const { activeCommunities, communities, pastRaces: allPastRaces, communityById, eventHref, eventTarget, communitiesPath } = useCatalog()
+const { communities, communityBySlug, pastRaces: allPastRaces, communityById, eventHref, eventTarget, communitiesPath } = useCatalog()
 
 // Dua jenis panel saja, dipakai berulang. Di HP tanpa padding samping, jadi isi langsung sejajar margin halaman 24px
 const panel = 'min-w-0 rounded-3xl py-5 md:p-7'
 const panelDark = 'min-w-0 overflow-hidden rounded-3xl p-5 text-white md:p-7'
 
+// "Bawa pulang ceritanya": 8 katalog Gerai Kompas (merchandise umum + merchandise event), tanpa label event
+const merchItems = [...gerai, ...eventMerch].slice(0, 8)
+
 const soonCommunities = communities.filter(c => c.status === 'coming-soon')
-// Baru satu komunitas aktif (BRC): tampil sebagai sorotan besar; lebih dari satu: daftar
-const singleCommunity = computed(() => (activeCommunities.length === 1 && !soonCommunities.length ? activeCommunities[0]! : null))
-const shownCommunities = activeCommunities
+// Section Komunitas dari homepage.json: satu item = sorotan besar (foto + ringkasan), lebih dari satu = daftar
+const communitySection = computed(() => sirkel.homepage?.communities)
+const shownCommunities = computed(() => (communitySection.value?.items ?? []).flatMap((item) => {
+  const community = communityBySlug(item.community)
+  return community ? [{ ...item, community, image: item.image ?? community.cover }] : []
+}))
+const singleCommunity = computed(() => (shownCommunities.value.length === 1 && !soonCommunities.length ? shownCommunities.value[0]! : null))
 
 // Carousel merchandise (desktop): panah geser satu halaman (4 kartu); panah hilang di ujung
 const merchScroller = ref<HTMLElement | null>(null)

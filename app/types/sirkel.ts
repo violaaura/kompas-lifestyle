@@ -5,6 +5,7 @@
  *   sirkel/
  *     homepage.json                    → SirkelHomepage
  *     partnership.json                 → SirkelPartnership
+ *     eventpage.json                   → SirkelEventPage
  *     community/brc/
  *       homepage.json                  → CommunityHomepage
  *       events.json                    → CommunityEvents
@@ -67,8 +68,43 @@ export interface SirkelHomepage {
     lede: string
     image: Photo
   }
+  /** Section "Komunitas" di beranda: satu item = sorotan besar (foto + ringkasan), lebih dari satu = daftar */
+  communities: {
+    title: string
+    linkLabel: string
+    items: HomeCommunityItem[]
+  }
   /** Event milik Kompas (bukan komunitas), mis. The Ultimate 10K Series dan Borobudur Marathon */
   events: EventItem[]
+}
+
+export interface HomeCommunityItem {
+  /** slug komunitas, mis. "brc" (harus ada di folder community/) */
+  community: string
+  /** Foto sorotan; kosong = foto sampul komunitas */
+  image?: Photo
+  /** Ringkasan di bawah nama; kosong = ringkasan komunitas */
+  description?: string
+  ctaLabel?: string
+}
+
+/** eventpage.json — halaman Event: hero dan daftar event yang ditampilkan */
+export interface SirkelEventPage {
+  hero: {
+    /** Label kecil di atas judul (mis. "Segera hadir"); kosong = disembunyikan */
+    badge?: string
+    title: string
+    lede: string
+    /** src: path di public/ (mis. /img/events/...) atau URL lengkap */
+    image: Photo
+  }
+  list: {
+    title: string
+    /** id event (dari homepage.json atau community/<slug>/events.json), tampil sesuai urutan */
+    eventIds: string[]
+    pastBadge: string
+    empty: { title: string, body: string }
+  }
 }
 
 /** community/<slug>/homepage.json — profil & media halaman Ringkasan komunitas */

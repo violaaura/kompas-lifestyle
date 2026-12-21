@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "badge": "Segera hadir",
+    "title": "Kumpul seru berikutnya lagi kami siapin.",
+    "lede": "Sebentar lagi, semua event dari tiap komunitas kumpul di satu kalender. Siapin jadwalmu, ya. Sambil nunggu, intip dulu event yang pernah kami gelar.",
+    "image": {
+      "src": "/img/events/hero-brc-crew.webp",
+      "alt": "Empat member Blueprint Running Crew melompat kegirangan dengan latar gedung kota",
+      "page": ""
+    }
+  },
+  "list": {
+    "title": "Event yang pernah kami gelar",
+    "eventIds": [
+      "u10k-semarang",
+      "borobudur-marathon",
+      "u10k-tangerang",
+      "u10k-suroboyo",
+      "u10k-bandoeng"
+    ],
+    "pastBadge": "Selesai",
+    "empty": {
+      "title": "Belum ada event yang pernah digelar",
+      "body": "Arsip event akan muncul di sini setelah event pertama selesai."
+    }
+  }
+}

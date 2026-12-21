@@ -24,7 +24,8 @@ Semua konten dibaca dari file JSON saat aplikasi dibuka (`app/plugins/sirkel.ts`
 ```
 public/sirkel/
   partnership.json                teks pembuka, logo partner, dan pertanyaan form inquiry
-  homepage.json                   hero beranda + event Kompas (The Ultimate 10K Series, Borobudur Marathon)
+  homepage.json                   hero beranda, section Komunitas, + event Kompas (The Ultimate 10K Series, Borobudur Marathon)
+  eventpage.json                  halaman Event: hero + daftar event (eventIds, urutan tampil) + empty state
   community/brc/
     homepage.json                 profil BRC + video/foto hero
     events.json                   kegiatan rutin (programs) + BRC Monthly Run
