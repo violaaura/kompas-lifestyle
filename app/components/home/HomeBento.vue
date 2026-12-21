@@ -18,9 +18,9 @@
         </div>
 
         <div class="relative mx-auto w-full max-w-[420px] lg:col-span-5 lg:max-w-none lg:pl-8">
-          <!-- Aksen KV SIRKEL: lengkung vermilion di belakang foto, lingkaran cobalt & titik kuning (bentuk geometris, warna kontras) -->
+          <!-- Aksen KV SIRKEL: lengkung vermilion di belakang foto, lingkaran cobalt di depan foto, titik kuning (bentuk geometris, warna kontras) -->
           <div class="absolute inset-y-0 -right-3 left-5 translate-x-3 -translate-y-3 rounded-b-[32px] rounded-t-full bg-sirkel-vermilion lg:left-11" aria-hidden="true" />
-          <div class="absolute -bottom-6 -left-2 h-24 w-24 rounded-full bg-sirkel-cobalt md:h-28 md:w-28 lg:left-2" aria-hidden="true" />
+          <div class="absolute -bottom-6 -left-2 z-10 h-24 w-24 rounded-full bg-sirkel-cobalt md:h-28 md:w-28 lg:left-2" aria-hidden="true" />
           <div class="absolute -top-2 left-8 h-8 w-8 rounded-full bg-sirkel-yellow lg:left-14" aria-hidden="true" />
           <div class="relative aspect-[4/5] overflow-hidden rounded-b-[32px] rounded-t-full">
             <!-- Foto asli member komunitas Kompas (BRC Member Hub), bukan foto stok -->
