@@ -8,7 +8,7 @@
           <CommunityMark :id="community.id" :name="community.name" size="h-10 w-16 shrink-0 rounded ring-1 ring-white/20" />
           <div class="min-w-0">
             <nav class="flex items-center gap-1 text-xs text-white/70" aria-label="Breadcrumb">
-              <NuxtLink :to="to('/communities')" class="hover:text-white">Komunitas</NuxtLink><Icon name="lucide:chevron-right" class="h-3 w-3" />
+              <span>Komunitas</span><Icon name="lucide:chevron-right" class="h-3 w-3" />
               <NuxtLink :to="hubPath()" class="hover:text-white">{{ community.shortName }}</NuxtLink>
             </nav>
             <p class="truncate" :class="[theme === 'brc' ? 'font-anton text-2xl uppercase' : 'font-grotesk text-2xl font-bold tracking-[-0.02em]']">{{ community.name }}</p>
@@ -76,7 +76,7 @@
 import type { CommunitySection } from '~/types/lifestyle'
 
 const { community, hubPath } = useCommunityHub()
-const { ui, to } = useConcept()
+const { ui } = useConcept()
 const route = useRoute()
 const auth = useAuthStore()
 const joinOpen = ref(false)

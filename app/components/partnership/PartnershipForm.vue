@@ -14,7 +14,7 @@
     </dl>
     <div class="mt-6 flex flex-wrap gap-3">
       <BaseAction variant="secondary" @click="reset">Kirim inquiry lain</BaseAction>
-      <BaseAction :to="to('/communities')" variant="text">Lihat komunitas</BaseAction>
+      <BaseAction :to="to(communitiesPath)" variant="text">Lihat komunitas</BaseAction>
     </div>
   </div>
 
@@ -94,6 +94,7 @@ const props = defineProps<Props>()
 // Sapaan formal "Anda" untuk partner
 const you = { suffix: ' Anda' }
 const { ui, to } = useConcept()
+const { communitiesPath } = useCatalog()
 const { show } = useToast()
 
 const blankAnswers = () => Object.fromEntries(props.content.questions.map(q => [q.key, ''])) as Record<string, string>

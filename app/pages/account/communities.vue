@@ -27,7 +27,7 @@
       </article>
     </div>
     <BaseEmpty v-else class="mt-6" title="Belum bergabung dengan komunitas" icon="lucide:users">
-      <BaseAction :to="to('/communities')">Temukan komunitas</BaseAction>
+      <BaseAction :to="to(communitiesPath)">Temukan komunitas</BaseAction>
     </BaseEmpty>
 
     <section v-if="suggestions.length" class="mt-10">
@@ -53,7 +53,7 @@ useHead({ title: 'Komunitas saya' })
 const { ui, to } = useConcept()
 const auth = useAuthStore()
 const { show } = useToast()
-const { communityById, activeCommunities } = useCatalog()
+const { communityById, activeCommunities, communitiesPath } = useCatalog()
 const c = (id: string) => communityById(id)!
 const confirmLeave = ref<string | null>(null)
 const joinId = ref<string | null>(null)

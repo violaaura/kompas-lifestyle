@@ -20,7 +20,7 @@
 
 <script setup lang="ts">
 const { to } = useConcept()
-const { activeCommunities } = useCatalog()
+const { communitiesPath } = useCatalog()
 const auth = useAuthStore()
 const route = useRoute()
 // Tinggi header (nav membungkus di mobile) → elemen sticky di bawahnya ikut tinggi sebenarnya
@@ -30,16 +30,14 @@ useResizeObserver(headerEl, (entries) => {
 })
 onUnmounted(() => document.documentElement.style.removeProperty('--kl-header'))
 
-const fullLinks = [
-  { label: 'Beranda', path: '' },
-  { label: 'Komunitas', path: '/communities' },
-  { label: 'Event', path: '/events' },
-  { label: 'Merchandise', path: '/merch' },
-  { label: 'Partnership', path: '/partnership' },
+// Urutan menu: Event, Merchandise, Komunitas, Partnership. "Komunitas" langsung ke hub komunitas (BRC)
+const links = [
+  { label: 'Beranda', path: '', href: '' },
+  { label: 'Event', path: '/events', href: '/events' },
+  { label: 'Merchandise', path: '/merch', href: '/merch' },
+  { label: 'Komunitas', path: '/communities', href: communitiesPath },
+  { label: 'Partnership', path: '/partnership', href: '/partnership' },
 ]
-// Komunitas: bila baru ada satu komunitas aktif (BRC), menu langsung ke halamannya; lebih dari satu → direktori
-const soloCommunity = activeCommunities.length === 1 ? activeCommunities[0]! : null
-const links = fullLinks.map(l => ({ ...l, href: l.path === '/communities' && soloCommunity ? `/communities/${soloCommunity.slug}` : l.path }))
 
 const initials = computed(() => (auth.user?.name ?? 'SK').split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase())
 

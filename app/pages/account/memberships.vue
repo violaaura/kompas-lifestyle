@@ -75,7 +75,7 @@
       </article>
     </div>
     <BaseEmpty v-else class="mt-6" title="Belum ada membership" body="Gabung komunitas pertama dengan akun ini." icon="lucide:id-card">
-      <BaseAction :to="to('/communities')">Temukan komunitas</BaseAction>
+      <BaseAction :to="to(communitiesPath)">Temukan komunitas</BaseAction>
     </BaseEmpty>
   </div>
 </template>
@@ -85,7 +85,7 @@ useHead({ title: 'Membership saya' })
 const { ui, to } = useConcept()
 const auth = useAuthStore()
 const { show } = useToast()
-const { communityById, upcomingEvents, eventHref, eventTarget } = useCatalog()
+const { communityById, upcomingEvents, eventHref, eventTarget, communitiesPath } = useCatalog()
 
 const c = (id: string) => communityById(id)
 const card = 'rounded-2xl border border-kl-ink/10 bg-white'

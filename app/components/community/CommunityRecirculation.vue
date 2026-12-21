@@ -4,7 +4,7 @@
   <section v-if="others.length || nextElsewhere.length" class="border-t border-kl-ink/10 bg-kl-sand/60">
     <div class="space-y-12 py-12 md:py-14" :class="[ui.container]">
       <div v-if="others.length">
-        <BaseSectionHead title="Komunitas lain yang mungkin kamu suka" :link-to="to('/communities')" link-label="Semua komunitas" />
+        <BaseSectionHead title="Komunitas lain yang mungkin kamu suka" :link-to="to(communitiesPath)" link-label="Semua komunitas" />
         <div class="-mt-4 grid gap-2 md:grid-cols-2">
           <CommunityCard v-for="c in others" :key="c.id" :community="c" layout="row" @join="joinId = $event" />
         </div>
@@ -28,7 +28,7 @@ interface Props {
 }
 const props = defineProps<Props>()
 const { ui, to } = useConcept()
-const { activeCommunities, upcomingEvents, communityById } = useCatalog()
+const { activeCommunities, upcomingEvents, communityById, communitiesPath } = useCatalog()
 const picked = useLocalStorage<InterestId[]>('kl-interests', [])
 const joinId = ref<string | null>(null)
 

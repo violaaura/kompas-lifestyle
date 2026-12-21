@@ -12,21 +12,12 @@
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
       </div>
       <div class="absolute inset-x-0 bottom-0 pb-8 text-white" :class="[ui.container]">
-        <nav class="mb-3 flex flex-wrap items-center gap-1 text-xs text-white/80" aria-label="Breadcrumb">
-          <!-- Di hub komunitas: Kegiatan → program; di luar hub: Event → komunitas -->
-          <template v-if="inHub && community">
-            <NuxtLink :to="to(`/communities/${community.slug}/activities`)" class="hover:underline">Kegiatan</NuxtLink>
-            <template v-if="program">
-              <Icon name="lucide:chevron-right" class="h-3 w-3" />
-              <NuxtLink :to="to(`/communities/${community.slug}/activities/${program.slug}`)" class="hover:underline">{{ program.title }}</NuxtLink>
-            </template>
-          </template>
-          <template v-else>
-            <NuxtLink :to="to('/events')" class="hover:underline">Event</NuxtLink>
-            <template v-if="community">
-              <Icon name="lucide:chevron-right" class="h-3 w-3" />
-              <NuxtLink :to="to(`/communities/${community.slug}`)" class="hover:underline">{{ community.shortName }}</NuxtLink>
-            </template>
+        <!-- Breadcrumb hanya di luar hub komunitas (di dalam hub sudah ada navigasi tab komunitas) -->
+        <nav v-if="!inHub" class="mb-3 flex flex-wrap items-center gap-1 text-xs text-white/80" aria-label="Breadcrumb">
+          <NuxtLink :to="to('/events')" class="hover:underline">Event</NuxtLink>
+          <template v-if="community">
+            <Icon name="lucide:chevron-right" class="h-3 w-3" />
+            <NuxtLink :to="to(`/communities/${community.slug}`)" class="hover:underline">{{ community.shortName }}</NuxtLink>
           </template>
         </nav>
         <div class="flex flex-wrap gap-1.5">
@@ -173,12 +164,6 @@
       <BaseLightbox v-model:open="lightboxOpen" v-model:index="lightboxIndex" :photos="gallery" :title="event.title" />
     </section>
 
-    <section v-if="related.length" class="pb-16 last:pb-0" :class="[ui.container]">
-      <BaseSectionHead kicker="Lainnya" title="Event terkait" :link-to="inHub && community ? to(`/communities/${community.slug}/activities`) : to('/events')" :link-label="inHub ? 'Semua kegiatan' : 'Semua event'" />
-      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        <EventCard v-for="e in related" :key="e.id" :event="e" past-badge="Selesai" />
-      </div>
-    </section>
 
     <EventRsvpDialog :event="event" :open="rsvpOpen" @close="rsvpOpen = false" />
   </div>
@@ -198,11 +183,10 @@ const { ui, to } = useConcept()
 const route = useRoute()
 const auth = useAuthStore()
 const { show } = useToast()
-const { communityById, programById, pastEvents, pastRaces, isUpcoming } = useCatalog()
+const { communityById, isUpcoming } = useCatalog()
 
 // Halaman dipasang ulang tiap ganti event (rute berbeda), jadi cukup dibaca sekali
 const event = props.event
-const program = event.programId ? programById(event.programId) : null
 // Event MVP membawa galeri foto kegiatan (bentuk data MvpEvent)
 // Galeri hanya untuk event yang sudah berlangsung; tanpa foto event, pakai foto komunitas penyelenggara
 const participants = (event as EventItem & { stats?: string }).stats ?? null
@@ -248,11 +232,6 @@ const regStateLabel = computed(() => ({
   cancelled: 'Dibatalkan',
 }[registration.value?.state ?? 'registered']))
 
-// Event terkait: untuk sementara event yang sudah lewat, terbaru dulu — dari komunitas yang sama,
-// atau race Kompas lain untuk event tanpa komunitas (Borobudur Marathon cukup satu edisi)
-const related = (event.communityId ? pastEvents.filter(e => e.communityId === event.communityId) : pastRaces)
-  .filter(e => e.id !== event.id)
-  .slice(0, 4)
 
 function cancel() {
   auth.cancelRegistration(event.id)

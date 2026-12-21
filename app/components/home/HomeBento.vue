@@ -13,7 +13,7 @@
           <h1 v-if="hero" :class="ui.display">{{ hero.title }} <span class="text-kl-cobalt">{{ hero.highlight }}</span></h1>
           <p v-if="hero" class="mt-6 max-w-xl text-lg leading-relaxed text-kl-ink/70">{{ hero.lede }}</p>
           <div class="mt-8 flex flex-wrap gap-3">
-            <BaseAction :to="to(exploreCommunitiesPath)" size="lg" icon="lucide:arrow-right">Jelajahi komunitas</BaseAction>
+            <BaseAction :to="to(communitiesPath)" size="lg" icon="lucide:arrow-right">Jelajahi komunitas</BaseAction>
           </div>
         </div>
 
@@ -106,7 +106,7 @@
       <!-- Komunitas (kiri, 8 kolom) + kolaborasi (kanan): setelah Event & Merchandise -->
       <!-- Desktop: jarak dari Merchandise ke judul Komunitas 60px → 90px (+50%); kartu kolaborasi ikut turun agar tetap sejajar -->
       <section class="flex min-w-0 flex-col lg:col-span-8 lg:self-stretch" :class="[panel, singleCommunity ? 'lg:mt-[30px] lg:py-0' : '']">
-        <BaseSectionHead compact title="Komunitas" :link-to="to('/communities')" link-label="Semua komunitas" />
+        <BaseSectionHead compact title="Komunitas" :link-to="to(communitiesPath)" link-label="Lihat komunitas" />
         <!-- Satu komunitas (MVP): foto di atas mengisi sisa panel agar sejajar kolom kanan, lalu logo + nama + ringkasan -->
         <template v-if="singleCommunity">
           <NuxtLink :to="to(`/communities/${singleCommunity.slug}`)" class="group relative block min-h-[160px] flex-1 overflow-hidden rounded-3xl" aria-hidden="true" tabindex="-1">
@@ -117,10 +117,10 @@
         <div v-else>
           <CommunityCard v-for="c in shownCommunities.slice(0, 4)" :key="c.id" :community="c" layout="row" @join="joinId = $event" />
           <p v-if="!shownCommunities.length" class="py-3" :class="[ui.muted]">Komunitas baru akan terus bertambah.</p>
-          <NuxtLink v-if="shownCommunities.length > 4" :to="to('/communities')" class="mt-3 inline-flex items-center gap-1 text-sm" :class="[ui.link]">{{ shownCommunities.length - 4 }} komunitas lainnya <Icon name="lucide:arrow-right" class="h-4 w-4" /></NuxtLink>
+          <NuxtLink v-if="shownCommunities.length > 4" :to="to(communitiesPath)" class="mt-3 inline-flex items-center gap-1 text-sm" :class="[ui.link]">{{ shownCommunities.length - 4 }} komunitas lainnya <Icon name="lucide:arrow-right" class="h-4 w-4" /></NuxtLink>
         </div>
         <div v-if="soonCommunities.length" class="mt-auto pt-6">
-          <NuxtLink :to="to('/communities')" class="group flex items-center gap-3 rounded-2xl bg-kl-paper p-3 transition-colors hover:bg-kl-tint">
+          <NuxtLink :to="to(communitiesPath)" class="group flex items-center gap-3 rounded-2xl bg-kl-paper p-3 transition-colors hover:bg-kl-tint">
             <span class="flex shrink-0 -space-x-4">
               <CommunityMark v-for="c in soonCommunities.slice(0, 4)" :id="c.id" :key="c.id" :name="c.name" size="h-9 w-14 rounded-md ring-2 ring-kl-paper" />
             </span>
@@ -163,7 +163,7 @@ const { ui, to } = useConcept()
 const sirkel = useSirkelStore()
 const hero = computed(() => sirkel.homepage?.hero)
 const brcMedia = computed(() => sirkel.community('brc')?.homepage.media)
-const { activeCommunities, communities, pastRaces: allPastRaces, communityById, eventHref, eventTarget } = useCatalog()
+const { activeCommunities, communities, pastRaces: allPastRaces, communityById, eventHref, eventTarget, communitiesPath } = useCatalog()
 
 // Dua jenis panel saja, dipakai berulang. Di HP tanpa padding samping, jadi isi langsung sejajar margin halaman 24px
 const panel = 'min-w-0 rounded-3xl py-5 md:p-7'
@@ -206,7 +206,5 @@ const raceTiles: RaceTile[] = [
 const raceTile = (i: number) => raceTiles[i] ?? smallRaceTile
 
 const joinId = ref<string | null>(null)
-// "Jelajahi komunitas": kalau baru satu komunitas aktif (BRC), langsung ke halamannya — sama seperti menu header
-const exploreCommunitiesPath = activeCommunities.length === 1 ? `/communities/${activeCommunities[0]!.slug}` : '/communities'
 const collabTypes = ['Sponsorship', 'Brand Activation', 'Event Collaboration', 'Member Perks']
 </script>

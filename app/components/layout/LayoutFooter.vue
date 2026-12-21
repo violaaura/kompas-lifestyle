@@ -28,12 +28,14 @@
 
 <script setup lang="ts">
 const { to } = useConcept()
+const { communitiesPath } = useCatalog()
 
 interface FooterLink { label: string, to: string, external?: boolean }
 const lsColumns: { title: string, links: FooterLink[] }[] = [
   { title: 'Jelajahi', links: [
-    { label: 'Komunitas', to: to('/communities') },
     { label: 'Event', to: to('/events') },
+    { label: 'Merchandise', to: to('/merch') },
+    { label: 'Komunitas', to: to(communitiesPath) },
   ] },
   { title: 'Info', links: [
     { label: 'Partnership', to: to('/partnership') },

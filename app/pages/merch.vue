@@ -18,7 +18,6 @@
         <div class="relative aspect-[4/5] overflow-hidden rounded-2xl bg-ls-sand">
           <img v-if="m.kind === 'zine'" :src="publicAsset(m.image)" :alt="`Sampul ${m.name}`" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
           <img v-else :src="m.image" :alt="m.name" loading="lazy" class="h-full w-full object-contain p-6 mix-blend-multiply transition-transform duration-500 group-hover:scale-105" :class="[m.price === 'Habis' ? 'opacity-50 grayscale' : '']">
-          <span v-if="m.tag" class="absolute bottom-3 left-3 rounded-full bg-ls-ink/85 px-3 py-1 font-grotesk text-xs font-semibold text-white">{{ m.tag }}</span>
         </div>
         <p class="mt-3 line-clamp-2 font-grotesk text-lg font-bold leading-snug tracking-[-0.02em] group-hover:text-kl-cobalt">{{ m.name }}</p>
         <p class="mt-0.5 truncate text-sm text-kl-ink/60">{{ m.series }}</p>
@@ -47,12 +46,12 @@ import { eventMerch, merchItems, merchPriceNote, zines } from '~/data/merch'
 const { ui } = useConcept()
 useHead({ title: 'Merchandise' })
 
-interface Item { name: string, series: string, price: string, originalPrice?: string, image: string, url: string, kind: 'kompas' | 'event' | 'zine', tag?: string }
+interface Item { name: string, series: string, price: string, originalPrice?: string, image: string, url: string, kind: 'kompas' | 'event' | 'zine' }
 
 // Produk asli Gerai Kompas (data/merch.ts); merch komunitas belum dirilis
 const items: Item[] = [
-  ...eventMerch.map(m => ({ ...m, kind: 'event' as const, tag: m.event })),
+  ...eventMerch.map(m => ({ ...m, kind: 'event' as const })),
   ...merchItems.map(m => ({ ...m, kind: 'kompas' as const })),
-  ...zines.map(z => ({ ...z, kind: 'zine' as const, tag: 'Kompas Zine' })),
+  ...zines.map(z => ({ ...z, kind: 'zine' as const })),
 ]
 </script>

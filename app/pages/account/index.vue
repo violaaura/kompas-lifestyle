@@ -13,7 +13,7 @@
         <li v-for="m in auth.memberships" :key="m.communityId" class="rounded-full bg-white/15 px-3 py-1">{{ communityById(m.communityId)?.shortName }}: {{ m.statusLabel }}<template v-if="auth.isSubscriber(m.communityId)"> · Subscriber (simulasi)</template></li>
       </ul>
       <div class="mt-5 flex flex-wrap gap-2">
-        <BaseAction :to="to('/communities')" variant="inverse" size="sm">Jelajahi komunitas</BaseAction>
+        <BaseAction :to="to(communitiesPath)" variant="inverse" size="sm">Jelajahi komunitas</BaseAction>
         <BaseAction :to="to('/events')" variant="on-dark" size="sm">Cari event</BaseAction>
       </div>
     </section>
@@ -38,7 +38,7 @@
           </li>
         </ul>
         <BaseEmpty v-else class="mt-4" title="Belum ada komunitas" icon="lucide:users">
-          <BaseAction :to="to('/communities')" size="sm">Cari komunitas</BaseAction>
+          <BaseAction :to="to(communitiesPath)" size="sm">Cari komunitas</BaseAction>
         </BaseEmpty>
       </section>
 
@@ -117,7 +117,7 @@ import type { Reward } from '~/types/lifestyle'
 useHead({ title: 'Dashboard' })
 const { ui, to } = useConcept()
 const auth = useAuthStore()
-const { communityById, eventById, rewards, isUpcoming } = useCatalog()
+const { communityById, eventById, rewards, isUpcoming, communitiesPath } = useCatalog()
 
 const card = 'rounded-2xl border border-kl-ink/10 bg-white p-5 md:p-6'
 const hour = new Date().getHours()

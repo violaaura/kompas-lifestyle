@@ -25,11 +25,13 @@ export function useCatalog() {
   const isUpcoming = (e: EventItem) => e.status !== 'past' && e.startsAt.slice(0, 10) >= TODAY
   const sortByDate = (list: EventItem[], dir: 1 | -1 = 1) => [...list].sort((a, b) => dir * a.startsAt.localeCompare(b.startsAt))
 
+  // Halaman "Komunitas": hub komunitas pertama yang aktif (BRC); tidak ada halaman direktori
+  const communitiesPath = activeCommunities[0] ? `/communities/${activeCommunities[0].slug}` : '/'
+
   const communityById = (id: string | null) => communities.find(c => c.id === id) ?? null
   const communityBySlug = (slug: string) => communities.find(c => c.slug === slug && c.status === 'active') ?? null
   const eventBySlug = (slug: string) => events.find(e => e.slug === slug) ?? null
   const eventById = (id: string) => events.find(e => e.id === id) ?? null
-  const programBySlug = (communityId: string, slug: string) => programs.find(p => p.communityId === communityId && p.slug === slug) ?? null
   const programById = (id: string) => programs.find(p => p.id === id) ?? null
   // Alamat detail event: event komunitas tinggal di hub komunitasnya (navbar komunitas tetap ada);
   // event tanpa komunitas (race Kompas) di /events/<slug>
@@ -70,11 +72,11 @@ export function useCatalog() {
     pastRaces,
     isUpcoming,
     sortByDate,
+    communitiesPath,
     communityById,
     communityBySlug,
     eventBySlug,
     eventById,
-    programBySlug,
     programById,
     eventPath,
     eventUrl,

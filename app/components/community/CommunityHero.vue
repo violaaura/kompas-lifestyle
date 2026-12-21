@@ -25,7 +25,7 @@
     <div class="relative grid gap-8 pb-[72px] pt-10 md:py-14 lg:grid-cols-12 lg:items-start lg:pt-24 min-h-[560px] lg:min-h-[620px]" :class="[ui.container]">
       <div class="flex flex-col lg:col-span-7">
         <nav class="mb-5 flex items-center gap-1 text-xs text-white/70" aria-label="Breadcrumb">
-          <NuxtLink :to="to('/communities')" class="hover:text-white">Komunitas</NuxtLink><Icon name="lucide:chevron-right" class="h-3 w-3" /><span>BRC</span>
+          <span>Komunitas</span><Icon name="lucide:chevron-right" class="h-3 w-3" /><span>BRC</span>
         </nav>
         <div class="mt-auto md:mt-0">
           <h1>
@@ -51,7 +51,7 @@
     <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-transparent" />
     <div class="relative py-12 md:py-16" :class="[ui.container]">
       <nav class="mb-6 flex items-center gap-1 text-xs text-white/70 font-spacemono" aria-label="Breadcrumb">
-        <NuxtLink :to="to('/communities')" class="hover:text-white">Komunitas</NuxtLink><Icon name="lucide:chevron-right" class="h-3 w-3" /><span>{{ community.name }}</span>
+        <span>Komunitas</span><Icon name="lucide:chevron-right" class="h-3 w-3" /><span>{{ community.name }}</span>
       </nav>
       <div class="mt-3 flex items-center gap-4">
         <CommunityMark v-if="community.isDemoContent" :id="community.id" :name="community.name" size="h-20 w-32 shrink-0 rounded-lg md:h-24 md:w-[154px]" />
