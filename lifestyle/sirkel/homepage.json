@@ -9,6 +9,22 @@
       "page": "https://campaign.kompas.id/brc-member-hub/"
     }
   },
+  "communities": {
+    "title": "Komunitas",
+    "linkLabel": "Lihat komunitas",
+    "items": [
+      {
+        "community": "brc",
+        "image": {
+          "src": "https://campaign.kompas.id/wp-content/uploads/2026/09/brc-running.webp",
+          "alt": "Pelari Blueprint Running Crew saat BRC Monthly Run",
+          "page": "https://campaign.kompas.id/brc-member-hub/"
+        },
+        "description": "Blueprint Running Crew by Harian Kompas menghubungkan lari dengan lifestyle, wellness, komunitas, kreativitas, dan pengalaman kota.",
+        "ctaLabel": "Selengkapnya"
+      }
+    ]
+  },
   "events": [
     {
       "id": "borobudur-marathon",

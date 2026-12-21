@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{B as e,Ct as t,F as n,P as r,Q as i,_ as a,d as o,i as s,y as c}from"#entry";import{t as l}from"./3xyBFfmj.js";var u=e({__name:`[event]`,setup(e){let u=a(),{eventBySlug:d}=s(),f=d(String(u.params.event));if(!f)throw c({statusCode:404,statusMessage:`Event tidak ditemukan`,fatal:!0});return o({title:f.title}),(e,a)=>t(f)?(i(),r(l,{key:0,event:t(f)},null,8,[`event`])):n(``,!0)}});export{u as default};

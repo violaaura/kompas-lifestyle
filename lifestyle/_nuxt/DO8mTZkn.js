@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as e,Ct as t,P as n,Q as r,_ as i,d as a,i as o,y as s}from"#entry";import{n as c}from"./BROpbpCw.js";import{t as l}from"./3xyBFfmj.js";var u=e({__name:`[event]`,setup(e){let u=i(),{community:d}=c(),{eventBySlug:f}=o(),p=f(String(u.params.event));if(!p||p.communityId!==d.id)throw s({statusCode:404,statusMessage:`Event tidak ditemukan`,fatal:!0});let m=p;return a({title:m.title}),(e,i)=>(r(),n(l,{event:t(m),"in-hub":``},null,8,[`event`]))}});export{u as default};
